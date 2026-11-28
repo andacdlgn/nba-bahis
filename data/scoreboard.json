@@ -33,15 +33,15 @@
       "start": "2026-11-28T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "9:26 - 1st",
+      "detail": "8:10 - 1st",
       "period": 1,
-      "clock": "9:26",
+      "clock": "8:10",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "CHA",
         "name": "Hornets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "score": 5,
+        "score": 7,
         "winner": false,
         "rec": "4-13"
       },
@@ -49,7 +49,7 @@
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 8,
+        "score": 14,
         "winner": false,
         "rec": "4-14"
       },
@@ -137,5 +137,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-11-28T23:13:41Z"
+  "updatedAt": "2026-11-28T23:17:42Z"
 }
