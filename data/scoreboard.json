@@ -6,9 +6,9 @@
       "start": "2026-11-28T22:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:44 - 2nd",
+      "detail": "1:20 - 2nd",
       "period": 2,
-      "clock": "2:44",
+      "clock": "1:20",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "WSH",
@@ -137,5 +137,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-11-28T22:57:36Z"
+  "updatedAt": "2026-11-28T23:01:37Z"
 }
