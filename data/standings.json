@@ -88,14 +88,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "color": "#ce1141",
       "altColor": "#000000",
-      "wins": 6,
+      "wins": 7,
       "losses": 12,
-      "seed": 11,
-      "gb": "9",
-      "pct": 0.333,
-      "streak": "W2",
-      "last10": "5-5",
-      "home": "2-6",
+      "seed": 10,
+      "gb": "8.5",
+      "pct": 0.368,
+      "streak": "W3",
+      "last10": "6-4",
+      "home": "3-6",
       "road": "4-6"
     },
     {
@@ -222,14 +222,14 @@
       "color": "#0c2340",
       "altColor": "#ffd520",
       "wins": 6,
-      "losses": 13,
+      "losses": 14,
       "seed": 12,
-      "gb": "9.5",
-      "pct": 0.316,
-      "streak": "L1",
+      "gb": "10",
+      "pct": 0.3,
+      "streak": "L2",
       "last10": "3-7",
       "home": "3-6",
-      "road": "3-6"
+      "road": "3-7"
     },
     {
       "id": "12",
@@ -565,7 +565,7 @@
       "altColor": "#002b5c",
       "wins": 7,
       "losses": 13,
-      "seed": 10,
+      "seed": 11,
       "gb": "9",
       "pct": 0.35,
       "streak": "L2",
@@ -574,5 +574,5 @@
       "road": "4-6"
     }
   ],
-  "updatedAt": "2026-11-29T03:23:08Z"
+  "updatedAt": "2026-11-29T03:27:10Z"
 }
