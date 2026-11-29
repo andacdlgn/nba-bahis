@@ -35,7 +35,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "12:00",
+      "clock": "0.0",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "CHA",
@@ -114,15 +114,15 @@
       "start": "2026-11-29T01:30Z",
       "state": "in",
       "completed": false,
-      "detail": "0.0 - 1st",
-      "period": 1,
-      "clock": "0.0",
+      "detail": "10:57 - 2nd",
+      "period": 2,
+      "clock": "10:57",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 36,
+        "score": 38,
         "winner": false,
         "rec": "14-5"
       },
@@ -137,5 +137,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-11-29T02:06:40Z"
+  "updatedAt": "2026-11-29T02:10:42Z"
 }
