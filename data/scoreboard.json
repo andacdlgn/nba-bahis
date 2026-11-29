@@ -58,19 +58,19 @@
     {
       "id": "401910048",
       "start": "2026-11-29T01:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "25.6 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "25.6",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "CHI",
         "name": "Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
         "score": 108,
-        "winner": false,
-        "rec": "6-12"
+        "winner": true,
+        "rec": "7-12"
       },
       "away": {
         "abbr": "IND",
@@ -78,7 +78,7 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
         "score": 107,
         "winner": false,
-        "rec": "6-13"
+        "rec": "6-14"
       },
       "seasonType": 2
     },
@@ -114,15 +114,15 @@
       "start": "2026-11-29T01:30Z",
       "state": "in",
       "completed": false,
-      "detail": "End of 3rd",
-      "period": 3,
-      "clock": "0.0",
-      "typeName": "STATUS_END_PERIOD",
+      "detail": "9:34 - 4th",
+      "period": 4,
+      "clock": "9:34",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 93,
+        "score": 105,
         "winner": false,
         "rec": "14-5"
       },
@@ -130,12 +130,12 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 75,
+        "score": 77,
         "winner": false,
         "rec": "16-4"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-11-29T03:19:07Z"
+  "updatedAt": "2026-11-29T03:23:08Z"
 }

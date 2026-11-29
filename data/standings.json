@@ -185,7 +185,7 @@
       "altColor": "#1d428a",
       "wins": 10,
       "losses": 9,
-      "seed": 10,
+      "seed": 9,
       "gb": "5.5",
       "pct": 0.526,
       "streak": "L1",
@@ -316,14 +316,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "color": "#00471b",
       "altColor": "#eee1c6",
-      "wins": 2,
+      "wins": 3,
       "losses": 18,
       "seed": 15,
-      "gb": "14",
-      "pct": 0.1,
-      "streak": "L2",
-      "last10": "1-9",
-      "home": "1-9",
+      "gb": "13.5",
+      "pct": 0.143,
+      "streak": "W1",
+      "last10": "2-8",
+      "home": "2-9",
       "road": "1-9"
     },
     {
@@ -393,14 +393,14 @@
       "color": "#007ac1",
       "altColor": "#ef3b24",
       "wins": 10,
-      "losses": 9,
-      "seed": 9,
-      "gb": "5.5",
-      "pct": 0.526,
-      "streak": "L3",
-      "last10": "3-7",
+      "losses": 10,
+      "seed": 10,
+      "gb": "6",
+      "pct": 0.5,
+      "streak": "L4",
+      "last10": "2-8",
       "home": "6-2",
-      "road": "4-7"
+      "road": "4-8"
     },
     {
       "id": "19",
@@ -574,5 +574,5 @@
       "road": "4-6"
     }
   ],
-  "updatedAt": "2026-11-29T01:42:32Z"
+  "updatedAt": "2026-11-29T03:23:08Z"
 }
