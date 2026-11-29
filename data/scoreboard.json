@@ -60,15 +60,15 @@
       "start": "2026-11-29T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "4:42 - 2nd",
+      "detail": "1:48 - 2nd",
       "period": 2,
-      "clock": "4:42",
+      "clock": "1:48",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "CHI",
         "name": "Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "score": 37,
+        "score": 44,
         "winner": false,
         "rec": "6-12"
       },
@@ -76,7 +76,7 @@
         "abbr": "IND",
         "name": "Pacers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "score": 51,
+        "score": 58,
         "winner": false,
         "rec": "6-13"
       },
@@ -87,9 +87,9 @@
       "start": "2026-11-29T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:52 - 2nd",
+      "detail": "3:05 - 2nd",
       "period": 2,
-      "clock": "3:52",
+      "clock": "3:05",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIL",
@@ -103,7 +103,7 @@
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 51,
+        "score": 54,
         "winner": false,
         "rec": "10-9"
       },
@@ -114,9 +114,9 @@
       "start": "2026-11-29T01:30Z",
       "state": "in",
       "completed": false,
-      "detail": "6:42 - 1st",
+      "detail": "0.0 - 1st",
       "period": 1,
-      "clock": "6:42",
+      "clock": "0.0",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "HOU",
@@ -137,5 +137,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-11-29T01:50:35Z"
+  "updatedAt": "2026-11-29T01:54:36Z"
 }
