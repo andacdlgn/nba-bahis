@@ -31,30 +31,30 @@
     {
       "id": "401909451",
       "start": "2026-12-05T02:30Z",
-      "state": "in",
-      "completed": false,
-      "detail": "5.8 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "5.8",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
         "score": 122,
         "winner": false,
-        "rec": "12-9"
+        "rec": "12-10"
       },
       "away": {
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
         "score": 129,
-        "winner": false,
-        "rec": "18-5"
+        "winner": true,
+        "rec": "19-5"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-05T05:18:40Z"
+  "updatedAt": "2026-12-05T05:22:41Z"
 }
