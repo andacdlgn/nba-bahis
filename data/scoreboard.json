@@ -4,17 +4,17 @@
     {
       "id": "401909450",
       "start": "2026-12-05T00:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "12/4 - 7:00 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "1:46 - 4th",
+      "period": 4,
+      "clock": "1:46",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ATL",
         "name": "Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": 0,
+        "score": 97,
         "winner": false,
         "rec": "13-8"
       },
@@ -22,7 +22,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 0,
+        "score": 92,
         "winner": false,
         "rec": "18-5"
       },
@@ -56,5 +56,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-04T19:05:36Z"
+  "updatedAt": "2026-12-05T02:27:31Z"
 }
