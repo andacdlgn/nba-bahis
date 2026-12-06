@@ -33,9 +33,9 @@
       "start": "2026-12-06T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:15 - 4th",
+      "detail": "7:46 - 4th",
       "period": 4,
-      "clock": "8:15",
+      "clock": "7:46",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "POR",
@@ -56,5 +56,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-06T05:02:18Z"
+  "updatedAt": "2026-12-06T05:06:20Z"
 }
