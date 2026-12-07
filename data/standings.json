@@ -242,7 +242,7 @@
       "altColor": "#c8102e",
       "wins": 5,
       "losses": 16,
-      "seed": 13,
+      "seed": 14,
       "gb": "12.5",
       "pct": 0.238,
       "streak": "L1",
@@ -317,14 +317,14 @@
       "color": "#00471b",
       "altColor": "#eee1c6",
       "wins": 5,
-      "losses": 18,
+      "losses": 19,
       "seed": 15,
-      "gb": "12.5",
-      "pct": 0.217,
-      "streak": "W3",
+      "gb": "13",
+      "pct": 0.208,
+      "streak": "L1",
       "last10": "4-6",
       "home": "4-9",
-      "road": "1-9"
+      "road": "1-10"
     },
     {
       "id": "16",
@@ -544,14 +544,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
       "color": "#4e008e",
       "altColor": "#79a3dc",
-      "wins": 5,
+      "wins": 6,
       "losses": 18,
-      "seed": 14,
-      "gb": "13.5",
-      "pct": 0.217,
-      "streak": "L1",
-      "last10": "4-6",
-      "home": "2-10",
+      "seed": 13,
+      "gb": "13",
+      "pct": 0.25,
+      "streak": "W1",
+      "last10": "5-5",
+      "home": "3-10",
       "road": "3-8"
     },
     {
@@ -574,5 +574,5 @@
       "road": "4-8"
     }
   ],
-  "updatedAt": "2026-12-06T22:57:52Z"
+  "updatedAt": "2026-12-07T00:30:33Z"
 }
