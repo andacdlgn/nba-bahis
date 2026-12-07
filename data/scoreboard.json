@@ -114,15 +114,15 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:00 - 4th",
+      "detail": "1:48 - 4th",
       "period": 4,
-      "clock": "3:00",
+      "clock": "1:48",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "score": 97,
+        "score": 101,
         "winner": false,
         "rec": "17-6"
       },
@@ -130,7 +130,7 @@
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 100,
+        "score": 102,
         "winner": false,
         "rec": "5-16"
       },
@@ -139,27 +139,27 @@
     {
       "id": "401937101",
       "start": "2026-12-07T00:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "5.0 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "5.0",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
         "score": 113,
         "winner": false,
-        "rec": "11-11"
+        "rec": "11-12"
       },
       "away": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "score": 117,
-        "winner": false,
-        "rec": "17-5"
+        "winner": true,
+        "rec": "18-5"
       },
       "seasonType": 2
     },
@@ -168,15 +168,15 @@
       "start": "2026-12-07T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "5:12 - 1st",
+      "detail": "3:47 - 1st",
       "period": 1,
-      "clock": "5:12",
+      "clock": "3:47",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DEN",
         "name": "Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "score": 16,
+        "score": 22,
         "winner": false,
         "rec": "11-9"
       },
@@ -184,12 +184,12 @@
         "abbr": "SAC",
         "name": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "score": 13,
+        "score": 15,
         "winner": false,
         "rec": "2-19"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-07T02:23:23Z"
+  "updatedAt": "2026-12-07T02:27:24Z"
 }
