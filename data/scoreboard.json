@@ -60,15 +60,15 @@
       "start": "2026-12-06T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:26 - 4th",
+      "detail": "5:40 - 4th",
       "period": 4,
-      "clock": "6:26",
+      "clock": "5:40",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "CLE",
         "name": "Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "score": 82,
+        "score": 84,
         "winner": false,
         "rec": "10-12"
       },
@@ -76,7 +76,7 @@
         "abbr": "ORL",
         "name": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "score": 98,
+        "score": 102,
         "winner": false,
         "rec": "10-10"
       },
@@ -87,9 +87,9 @@
       "start": "2026-12-06T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:51 - 4th",
+      "detail": "6:21 - 4th",
       "period": 4,
-      "clock": "6:51",
+      "clock": "6:21",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NY",
@@ -114,10 +114,10 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "5.4 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "5.4",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.1",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
@@ -191,5 +191,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-07T01:10:51Z"
+  "updatedAt": "2026-12-07T01:14:53Z"
 }
