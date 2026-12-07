@@ -60,9 +60,9 @@
       "start": "2026-12-06T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "5:21 - 3rd",
+      "detail": "4:38 - 3rd",
       "period": 3,
-      "clock": "5:21",
+      "clock": "4:38",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "CLE",
@@ -76,7 +76,7 @@
         "abbr": "ORL",
         "name": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "score": 63,
+        "score": 66,
         "winner": false,
         "rec": "10-10"
       },
@@ -87,9 +87,9 @@
       "start": "2026-12-06T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:40 - 3rd",
+      "detail": "7:32 - 3rd",
       "period": 3,
-      "clock": "8:40",
+      "clock": "7:32",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NY",
@@ -114,9 +114,9 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:28 - 1st",
+      "detail": "33.5 - 1st",
       "period": 1,
-      "clock": "2:28",
+      "clock": "33.5",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
@@ -130,7 +130,7 @@
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 15,
+        "score": 21,
         "winner": false,
         "rec": "5-16"
       },
@@ -141,9 +141,9 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "10.3 - 1st",
-      "period": 1,
-      "clock": "10.3",
+      "detail": "11:03 - 2nd",
+      "period": 2,
+      "clock": "11:03",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "OKC",
@@ -191,5 +191,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-07T00:34:35Z"
+  "updatedAt": "2026-12-07T00:38:37Z"
 }
