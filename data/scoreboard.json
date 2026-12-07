@@ -114,9 +114,9 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:52 - 4th",
+      "detail": "3:00 - 4th",
       "period": 4,
-      "clock": "3:52",
+      "clock": "3:00",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
@@ -130,7 +130,7 @@
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 98,
+        "score": 100,
         "winner": false,
         "rec": "5-16"
       },
@@ -141,9 +141,9 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "29.5 - 4th",
+      "detail": "5.0 - 4th",
       "period": 4,
-      "clock": "29.5",
+      "clock": "5.0",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "OKC",
@@ -157,7 +157,7 @@
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 115,
+        "score": 117,
         "winner": false,
         "rec": "17-5"
       },
@@ -168,15 +168,15 @@
       "start": "2026-12-07T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:44 - 1st",
+      "detail": "5:12 - 1st",
       "period": 1,
-      "clock": "6:44",
+      "clock": "5:12",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DEN",
         "name": "Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "score": 12,
+        "score": 16,
         "winner": false,
         "rec": "11-9"
       },
@@ -184,12 +184,12 @@
         "abbr": "SAC",
         "name": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "score": 10,
+        "score": 13,
         "winner": false,
         "rec": "2-19"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-07T02:19:21Z"
+  "updatedAt": "2026-12-07T02:23:23Z"
 }
