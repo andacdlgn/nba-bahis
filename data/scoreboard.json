@@ -114,15 +114,15 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:35 - 4th",
+      "detail": "6:35 - 4th",
       "period": 4,
-      "clock": "7:35",
+      "clock": "6:35",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "score": 87,
+        "score": 89,
         "winner": false,
         "rec": "17-6"
       },
@@ -130,7 +130,7 @@
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 88,
+        "score": 90,
         "winner": false,
         "rec": "5-16"
       },
@@ -141,9 +141,9 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "4:42 - 4th",
+      "detail": "3:33 - 4th",
       "period": 4,
-      "clock": "4:42",
+      "clock": "3:33",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "OKC",
@@ -157,7 +157,7 @@
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 106,
+        "score": 109,
         "winner": false,
         "rec": "17-5"
       },
@@ -166,12 +166,12 @@
     {
       "id": "401937102",
       "start": "2026-12-07T02:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "12/6 - 9:00 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "11:41 - 1st",
+      "period": 1,
+      "clock": "11:41",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DEN",
         "name": "Nuggets",
@@ -191,5 +191,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-07T02:07:16Z"
+  "updatedAt": "2026-12-07T02:11:17Z"
 }
