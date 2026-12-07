@@ -60,15 +60,15 @@
       "start": "2026-12-06T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:04 - 4th",
+      "detail": "6:26 - 4th",
       "period": 4,
-      "clock": "8:04",
+      "clock": "6:26",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "CLE",
         "name": "Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "score": 81,
+        "score": 82,
         "winner": false,
         "rec": "10-12"
       },
@@ -76,7 +76,7 @@
         "abbr": "ORL",
         "name": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "score": 92,
+        "score": 98,
         "winner": false,
         "rec": "10-10"
       },
@@ -87,15 +87,15 @@
       "start": "2026-12-06T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:11 - 4th",
+      "detail": "6:51 - 4th",
       "period": 4,
-      "clock": "8:11",
+      "clock": "6:51",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NY",
         "name": "Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "score": 87,
+        "score": 89,
         "winner": false,
         "rec": "12-10"
       },
@@ -103,7 +103,7 @@
         "abbr": "WSH",
         "name": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "score": 95,
+        "score": 96,
         "winner": false,
         "rec": "7-15"
       },
@@ -114,15 +114,15 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:37 - 2nd",
+      "detail": "5.4 - 2nd",
       "period": 2,
-      "clock": "1:37",
+      "clock": "5.4",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "score": 47,
+        "score": 50,
         "winner": false,
         "rec": "17-6"
       },
@@ -130,7 +130,7 @@
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 37,
+        "score": 44,
         "winner": false,
         "rec": "5-16"
       },
@@ -191,5 +191,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-07T01:06:49Z"
+  "updatedAt": "2026-12-07T01:10:51Z"
 }
