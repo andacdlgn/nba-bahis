@@ -374,13 +374,13 @@
       "color": "#1d428a",
       "altColor": "#f58426",
       "wins": 12,
-      "losses": 10,
-      "seed": 6,
-      "gb": "5",
-      "pct": 0.545,
-      "streak": "L4",
-      "last10": "6-4",
-      "home": "7-5",
+      "losses": 11,
+      "seed": 7,
+      "gb": "5.5",
+      "pct": 0.522,
+      "streak": "L5",
+      "last10": "5-5",
+      "home": "7-6",
       "road": "5-5"
     },
     {
@@ -413,7 +413,7 @@
       "altColor": "#9ca0a3",
       "wins": 11,
       "losses": 10,
-      "seed": 7,
+      "seed": 6,
       "gb": "5.5",
       "pct": 0.524,
       "streak": "W4",
@@ -563,16 +563,16 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
       "color": "#e31837",
       "altColor": "#002b5c",
-      "wins": 7,
+      "wins": 8,
       "losses": 15,
       "seed": 12,
-      "gb": "10",
-      "pct": 0.318,
-      "streak": "L4",
-      "last10": "3-7",
+      "gb": "9.5",
+      "pct": 0.348,
+      "streak": "W1",
+      "last10": "4-6",
       "home": "3-7",
-      "road": "4-8"
+      "road": "5-8"
     }
   ],
-  "updatedAt": "2026-12-07T01:35:01Z"
+  "updatedAt": "2026-12-07T01:43:05Z"
 }

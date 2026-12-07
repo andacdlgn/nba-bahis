@@ -62,7 +62,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "CLE",
@@ -85,27 +85,27 @@
     {
       "id": "401937099",
       "start": "2026-12-06T23:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "0.1 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "0.1",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "NY",
         "name": "Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
         "score": 112,
         "winner": false,
-        "rec": "12-10"
+        "rec": "12-11"
       },
       "away": {
         "abbr": "WSH",
         "name": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
         "score": 115,
-        "winner": false,
-        "rec": "7-15"
+        "winner": true,
+        "rec": "8-15"
       },
       "seasonType": 2
     },
@@ -114,15 +114,15 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:18 - 3rd",
+      "detail": "4:02 - 3rd",
       "period": 3,
-      "clock": "6:18",
+      "clock": "4:02",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "score": 63,
+        "score": 65,
         "winner": false,
         "rec": "17-6"
       },
@@ -130,7 +130,7 @@
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 59,
+        "score": 65,
         "winner": false,
         "rec": "5-16"
       },
@@ -141,15 +141,15 @@
       "start": "2026-12-07T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:39 - 3rd",
+      "detail": "55.9 - 3rd",
       "period": 3,
-      "clock": "2:39",
+      "clock": "55.9",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 78,
+        "score": 81,
         "winner": false,
         "rec": "11-11"
       },
@@ -157,7 +157,7 @@
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 77,
+        "score": 81,
         "winner": false,
         "rec": "17-5"
       },
@@ -191,5 +191,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-07T01:39:04Z"
+  "updatedAt": "2026-12-07T01:43:05Z"
 }
