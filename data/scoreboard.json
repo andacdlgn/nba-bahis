@@ -1,114 +1,60 @@
 {
-  "day": "20261207",
+  "day": "20261208",
   "games": [
     {
-      "id": "401937103",
-      "start": "2026-12-08T00:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
+      "id": "401937079",
+      "start": "2026-12-09T00:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/8 - 7:00 PM EST",
+      "period": 0,
       "clock": "0.0",
-      "typeName": "STATUS_FINAL",
+      "typeName": "STATUS_SCHEDULED",
       "home": {
-        "abbr": "IND",
-        "name": "Pacers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "score": 138,
-        "winner": true,
-        "rec": "9-14"
-      },
-      "away": {
-        "abbr": "MIA",
-        "name": "Heat",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "score": 110,
+        "abbr": "ATL",
+        "name": "Hawks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+        "score": 0,
         "winner": false,
         "rec": "14-8"
       },
-      "seasonType": 2
-    },
-    {
-      "id": "401937104",
-      "start": "2026-12-08T00:30Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
-      "clock": "0.0",
-      "typeName": "STATUS_FINAL",
-      "home": {
-        "abbr": "TOR",
-        "name": "Raptors",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "score": 117,
-        "winner": true,
-        "rec": "9-13"
-      },
       "away": {
-        "abbr": "CHA",
-        "name": "Hornets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-        "score": 111,
+        "abbr": "BOS",
+        "name": "Celtics",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "score": 0,
         "winner": false,
-        "rec": "5-16"
+        "rec": "15-8"
       },
       "seasonType": 2
     },
     {
-      "id": "401937105",
-      "start": "2026-12-08T01:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
+      "id": "401937080",
+      "start": "2026-12-09T02:30Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/8 - 9:30 PM EST",
+      "period": 0,
       "clock": "0.0",
-      "typeName": "STATUS_FINAL",
+      "typeName": "STATUS_SCHEDULED",
       "home": {
-        "abbr": "CHI",
-        "name": "Bulls",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "score": 91,
+        "abbr": "MEM",
+        "name": "Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "score": 0,
         "winner": false,
-        "rec": "8-14"
+        "rec": "16-8"
       },
       "away": {
-        "abbr": "BKN",
-        "name": "Nets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 118,
-        "winner": true,
-        "rec": "7-15"
-      },
-      "seasonType": 2
-    },
-    {
-      "id": "401937106",
-      "start": "2026-12-08T01:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
-      "clock": "0.0",
-      "typeName": "STATUS_FINAL",
-      "home": {
-        "abbr": "NO",
-        "name": "Pelicans",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 119,
+        "abbr": "SA",
+        "name": "Spurs",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "score": 0,
         "winner": false,
-        "rec": "7-17"
-      },
-      "away": {
-        "abbr": "GS",
-        "name": "Warriors",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 120,
-        "winner": true,
-        "rec": "12-10"
+        "rec": "19-5"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-08T05:03:26Z"
+  "updatedAt": "2026-12-08T18:30:12Z"
 }
