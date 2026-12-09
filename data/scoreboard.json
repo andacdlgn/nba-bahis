@@ -31,30 +31,30 @@
     {
       "id": "401937080",
       "start": "2026-12-09T02:30Z",
-      "state": "in",
-      "completed": false,
-      "detail": "End of 3rd",
-      "period": 3,
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "period": 4,
       "clock": "0.0",
-      "typeName": "STATUS_END_PERIOD",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "MEM",
         "name": "Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": 70,
+        "score": 91,
         "winner": false,
-        "rec": "16-8"
+        "rec": "16-9"
       },
       "away": {
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 88,
-        "winner": false,
-        "rec": "19-5"
+        "score": 109,
+        "winner": true,
+        "rec": "20-5"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-09T04:48:03Z"
+  "updatedAt": "2026-12-09T07:13:54Z"
 }
