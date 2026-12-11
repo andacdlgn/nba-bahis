@@ -224,7 +224,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "PHX",
@@ -251,7 +251,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "GS",
@@ -278,7 +278,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "LAL",
@@ -328,30 +328,30 @@
     {
       "id": "401937117",
       "start": "2026-12-11T03:30Z",
-      "state": "in",
-      "completed": false,
-      "detail": "3:21 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "3:21",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "12:00",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 106,
+        "score": 113,
         "winner": false,
-        "rec": "5-17"
+        "rec": "5-18"
       },
       "away": {
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 119,
-        "winner": false,
-        "rec": "18-5"
+        "score": 127,
+        "winner": true,
+        "rec": "19-5"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-11T05:53:18Z"
+  "updatedAt": "2026-12-11T11:49:27Z"
 }
