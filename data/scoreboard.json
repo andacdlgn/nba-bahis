@@ -328,30 +328,30 @@
     {
       "id": "401910129",
       "start": "2026-12-17T02:47Z",
-      "state": "in",
-      "completed": false,
-      "detail": "End of 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "0.1",
-      "typeName": "STATUS_END_PERIOD",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
         "score": 118,
         "winner": false,
-        "rec": "20-7"
+        "rec": "20-8"
       },
       "away": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "score": 121,
-        "winner": false,
-        "rec": "19-6"
+        "winner": true,
+        "rec": "20-6"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-17T05:10:42Z"
+  "updatedAt": "2026-12-17T05:14:44Z"
 }
