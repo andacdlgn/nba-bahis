@@ -305,7 +305,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "HOU",
@@ -330,9 +330,9 @@
       "start": "2026-12-17T02:47Z",
       "state": "in",
       "completed": false,
-      "detail": "3:59 - 3rd",
+      "detail": "3:09 - 3rd",
       "period": 3,
-      "clock": "3:59",
+      "clock": "3:09",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
@@ -346,12 +346,12 @@
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 86,
+        "score": 90,
         "winner": false,
         "rec": "19-6"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-17T04:26:23Z"
+  "updatedAt": "2026-12-17T04:30:25Z"
 }
