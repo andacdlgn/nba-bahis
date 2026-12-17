@@ -330,9 +330,9 @@
       "start": "2026-12-17T02:47Z",
       "state": "in",
       "completed": false,
-      "detail": "3:57 - 4th",
+      "detail": "3:37 - 4th",
       "period": 4,
-      "clock": "3:57",
+      "clock": "3:37",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
@@ -353,5 +353,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-17T04:54:35Z"
+  "updatedAt": "2026-12-17T04:58:37Z"
 }
