@@ -330,15 +330,15 @@
       "start": "2026-12-17T02:47Z",
       "state": "in",
       "completed": false,
-      "detail": "Halftime",
-      "period": 2,
-      "clock": "0.0",
-      "typeName": "STATUS_HALFTIME",
+      "detail": "10:49 - 3rd",
+      "period": 3,
+      "clock": "10:49",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "score": 57,
+        "score": 61,
         "winner": false,
         "rec": "20-7"
       },
@@ -353,5 +353,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-17T04:02:12Z"
+  "updatedAt": "2026-12-17T04:06:14Z"
 }
