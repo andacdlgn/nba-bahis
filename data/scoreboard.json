@@ -62,7 +62,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "DEN",
@@ -83,5 +83,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-18T04:30:23Z"
+  "updatedAt": "2026-12-18T05:25:49Z"
 }
