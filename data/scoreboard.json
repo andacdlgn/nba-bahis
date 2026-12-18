@@ -60,9 +60,9 @@
       "start": "2026-12-18T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "14.6 - 3rd",
-      "period": 3,
-      "clock": "14.6",
+      "detail": "11:42 - 4th",
+      "period": 4,
+      "clock": "11:42",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DEN",
@@ -76,12 +76,12 @@
         "abbr": "ATL",
         "name": "Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": 91,
+        "score": 93,
         "winner": false,
         "rec": "15-10"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-18T03:54:07Z"
+  "updatedAt": "2026-12-18T03:58:09Z"
 }
