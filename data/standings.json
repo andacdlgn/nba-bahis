@@ -241,14 +241,14 @@
       "color": "#12173f",
       "altColor": "#c8102e",
       "wins": 5,
-      "losses": 20,
+      "losses": 21,
       "seed": 14,
-      "gb": "16.5",
-      "pct": 0.2,
-      "streak": "L5",
+      "gb": "17",
+      "pct": 0.192,
+      "streak": "L6",
       "last10": "1-9",
       "home": "4-7",
-      "road": "1-13"
+      "road": "1-14"
     },
     {
       "id": "13",
@@ -259,15 +259,15 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "color": "#552583",
       "altColor": "#fdb927",
-      "wins": 20,
+      "wins": 21,
       "losses": 6,
       "seed": 2,
-      "gb": "2",
-      "pct": 0.769,
-      "streak": "W2",
+      "gb": "1.5",
+      "pct": 0.778,
+      "streak": "W3",
       "last10": "7-3",
       "home": "9-3",
-      "road": "11-3"
+      "road": "12-3"
     },
     {
       "id": "29",
@@ -297,14 +297,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
       "color": "#98002e",
       "altColor": "#000000",
-      "wins": 17,
+      "wins": 18,
       "losses": 9,
       "seed": 3,
-      "gb": "2",
-      "pct": 0.654,
-      "streak": "L1",
-      "last10": "7-3",
-      "home": "10-3",
+      "gb": "1.5",
+      "pct": 0.667,
+      "streak": "W1",
+      "last10": "8-2",
+      "home": "11-3",
       "road": "7-6"
     },
     {
@@ -336,13 +336,13 @@
       "color": "#266092",
       "altColor": "#79bc43",
       "wins": 20,
-      "losses": 8,
+      "losses": 9,
       "seed": 4,
-      "gb": "3",
-      "pct": 0.714,
-      "streak": "L1",
-      "last10": "7-3",
-      "home": "10-5",
+      "gb": "3.5",
+      "pct": 0.69,
+      "streak": "L2",
+      "last10": "6-4",
+      "home": "10-6",
       "road": "10-3"
     },
     {
@@ -355,13 +355,13 @@
       "color": "#0a2240",
       "altColor": "#b4975a",
       "wins": 8,
-      "losses": 20,
+      "losses": 21,
       "seed": 12,
-      "gb": "15",
-      "pct": 0.286,
-      "streak": "L2",
+      "gb": "15.5",
+      "pct": 0.276,
+      "streak": "L3",
       "last10": "3-7",
-      "home": "4-11",
+      "home": "4-12",
       "road": "4-9"
     },
     {
@@ -506,15 +506,15 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "color": "#5a2d81",
       "altColor": "#6a7a82",
-      "wins": 3,
+      "wins": 4,
       "losses": 22,
       "seed": 15,
-      "gb": "18.5",
-      "pct": 0.12,
-      "streak": "L2",
+      "gb": "18",
+      "pct": 0.154,
+      "streak": "W1",
       "last10": "2-8",
       "home": "2-13",
-      "road": "1-9"
+      "road": "2-9"
     },
     {
       "id": "28",
@@ -574,5 +574,5 @@
       "road": "5-10"
     }
   ],
-  "updatedAt": "2026-12-19T03:29:28Z"
+  "updatedAt": "2026-12-19T03:33:30Z"
 }
