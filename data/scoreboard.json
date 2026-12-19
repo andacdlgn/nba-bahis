@@ -168,15 +168,15 @@
       "start": "2026-12-19T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:55 - 4th",
+      "detail": "3.1 - 4th",
       "period": 4,
-      "clock": "1:55",
+      "clock": "3.1",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIA",
         "name": "Heat",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "score": 114,
+        "score": 117,
         "winner": false,
         "rec": "17-9"
       },
@@ -184,7 +184,7 @@
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 94,
+        "score": 104,
         "winner": false,
         "rec": "5-20"
       },
@@ -220,27 +220,27 @@
     {
       "id": "401910141",
       "start": "2026-12-19T01:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "7.9 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "7.9",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "MIL",
         "name": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
         "score": 113,
         "winner": false,
-        "rec": "5-23"
+        "rec": "5-24"
       },
       "away": {
         "abbr": "PHX",
         "name": "Suns",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
         "score": 119,
-        "winner": false,
-        "rec": "12-14"
+        "winner": true,
+        "rec": "13-14"
       },
       "seasonType": 2
     },
@@ -249,15 +249,15 @@
       "start": "2026-12-19T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:59 - 4th",
+      "detail": "1:13 - 4th",
       "period": 4,
-      "clock": "3:59",
+      "clock": "1:13",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "score": 112,
+        "score": 116,
         "winner": false,
         "rec": "20-8"
       },
@@ -265,7 +265,7 @@
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 119,
+        "score": 129,
         "winner": false,
         "rec": "20-6"
       },
@@ -276,15 +276,15 @@
       "start": "2026-12-19T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:11 - 4th",
+      "detail": "38.4 - 4th",
       "period": 4,
-      "clock": "1:11",
+      "clock": "38.4",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 108,
+        "score": 112,
         "winner": false,
         "rec": "8-20"
       },
@@ -292,7 +292,7 @@
         "abbr": "SAC",
         "name": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "score": 121,
+        "score": 122,
         "winner": false,
         "rec": "3-22"
       },
@@ -303,9 +303,9 @@
       "start": "2026-12-19T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "10.3 - 4th",
+      "detail": "9.0 - 4th",
       "period": 4,
-      "clock": "10.3",
+      "clock": "9.0",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SA",
@@ -319,12 +319,12 @@
         "abbr": "CHI",
         "name": "Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-        "score": 108,
+        "score": 110,
         "winner": false,
         "rec": "11-15"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-19T03:25:26Z"
+  "updatedAt": "2026-12-19T03:29:28Z"
 }
