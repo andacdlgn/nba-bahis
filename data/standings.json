@@ -90,7 +90,7 @@
       "altColor": "#000000",
       "wins": 12,
       "losses": 16,
-      "seed": 8,
+      "seed": 9,
       "gb": "8",
       "pct": 0.429,
       "streak": "L1",
@@ -203,14 +203,14 @@
       "color": "#ce0e2d",
       "altColor": "#000000",
       "wins": 21,
-      "losses": 7,
+      "losses": 8,
       "seed": 3,
-      "gb": "1.5",
-      "pct": 0.75,
-      "streak": "W2",
-      "last10": "8-2",
+      "gb": "2",
+      "pct": 0.724,
+      "streak": "L1",
+      "last10": "7-3",
       "home": "14-2",
-      "road": "7-5"
+      "road": "7-6"
     },
     {
       "id": "11",
@@ -525,14 +525,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
       "color": "#d91244",
       "altColor": "#000000",
-      "wins": 11,
+      "wins": 12,
       "losses": 16,
-      "seed": 9,
-      "gb": "8.5",
-      "pct": 0.407,
-      "streak": "W1",
+      "seed": 8,
+      "gb": "8",
+      "pct": 0.429,
+      "streak": "W2",
       "last10": "5-5",
-      "home": "6-8",
+      "home": "7-8",
       "road": "5-8"
     },
     {
@@ -574,5 +574,5 @@
       "road": "5-11"
     }
   ],
-  "updatedAt": "2026-12-20T22:40:55Z"
+  "updatedAt": "2026-12-20T23:13:10Z"
 }
