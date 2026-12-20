@@ -6,10 +6,10 @@
       "start": "2026-12-20T20:00Z",
       "state": "in",
       "completed": false,
-      "detail": "End of 1st",
-      "period": 1,
-      "clock": "0.1",
-      "typeName": "STATUS_END_PERIOD",
+      "detail": "10:40 - 2nd",
+      "period": 2,
+      "clock": "10:40",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "BKN",
         "name": "Nets",
@@ -31,17 +31,17 @@
     {
       "id": "401910150",
       "start": "2026-12-20T20:30Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "12/20 - 3:30 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "10:34 - 1st",
+      "period": 1,
+      "clock": "10:34",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "TOR",
         "name": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "score": 0,
+        "score": 6,
         "winner": false,
         "rec": "11-16"
       },
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-20T20:39:58Z"
+  "updatedAt": "2026-12-20T20:44:00Z"
 }
