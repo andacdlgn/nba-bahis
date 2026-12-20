@@ -6,9 +6,9 @@
       "start": "2026-12-20T20:00Z",
       "state": "in",
       "completed": false,
-      "detail": "5:38 - 1st",
+      "detail": "3:37 - 1st",
       "period": 1,
-      "clock": "5:38",
+      "clock": "3:37",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "BKN",
@@ -22,7 +22,7 @@
         "abbr": "WSH",
         "name": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "score": 14,
+        "score": 19,
         "winner": false,
         "rec": "10-18"
       },
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-20T20:23:50Z"
+  "updatedAt": "2026-12-20T20:27:52Z"
 }
