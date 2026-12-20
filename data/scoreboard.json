@@ -87,10 +87,10 @@
       "start": "2026-12-20T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "32.5 - 3rd",
+      "detail": "End of 3rd",
       "period": 3,
-      "clock": "32.5",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_END_PERIOD",
       "home": {
         "abbr": "DEN",
         "name": "Nuggets",
@@ -110,5 +110,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-20T03:58:01Z"
+  "updatedAt": "2026-12-20T04:02:03Z"
 }
