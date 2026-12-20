@@ -87,9 +87,9 @@
       "start": "2026-12-20T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "9:19 - 3rd",
+      "detail": "8:46 - 3rd",
       "period": 3,
-      "clock": "9:19",
+      "clock": "8:46",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DEN",
@@ -110,5 +110,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-20T03:29:49Z"
+  "updatedAt": "2026-12-20T03:33:51Z"
 }
