@@ -87,15 +87,15 @@
       "start": "2026-12-20T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "11:38 - 3rd",
+      "detail": "9:19 - 3rd",
       "period": 3,
-      "clock": "11:38",
+      "clock": "9:19",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DEN",
         "name": "Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "score": 60,
+        "score": 69,
         "winner": false,
         "rec": "14-11"
       },
@@ -103,12 +103,12 @@
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 61,
+        "score": 65,
         "winner": false,
         "rec": "21-6"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-20T03:25:47Z"
+  "updatedAt": "2026-12-20T03:29:49Z"
 }
