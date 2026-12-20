@@ -33,9 +33,9 @@
       "start": "2026-12-20T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "4:58 - 4th",
+      "detail": "4:39 - 4th",
       "period": 4,
-      "clock": "4:58",
+      "clock": "4:39",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ATL",
@@ -87,15 +87,15 @@
       "start": "2026-12-20T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:44 - 1st",
+      "detail": "5:54 - 1st",
       "period": 1,
-      "clock": "6:44",
+      "clock": "5:54",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DEN",
         "name": "Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "score": 12,
+        "score": 14,
         "winner": false,
         "rec": "14-11"
       },
@@ -110,5 +110,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-20T02:17:20Z"
+  "updatedAt": "2026-12-20T02:21:22Z"
 }
