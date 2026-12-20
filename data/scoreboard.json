@@ -85,30 +85,30 @@
     {
       "id": "401910148",
       "start": "2026-12-20T02:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "10.8 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "10.8",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "DEN",
         "name": "Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "score": 106,
         "winner": false,
-        "rec": "14-11"
+        "rec": "14-12"
       },
       "away": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 112,
-        "winner": false,
-        "rec": "21-6"
+        "score": 114,
+        "winner": true,
+        "rec": "22-6"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-20T04:38:18Z"
+  "updatedAt": "2026-12-20T04:42:20Z"
 }
