@@ -6,15 +6,15 @@
       "start": "2026-12-20T20:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:53 - 1st",
+      "detail": "5:38 - 1st",
       "period": 1,
-      "clock": "6:53",
+      "clock": "5:38",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 11,
+        "score": 15,
         "winner": false,
         "rec": "9-18"
       },
@@ -22,7 +22,7 @@
         "abbr": "WSH",
         "name": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "score": 12,
+        "score": 14,
         "winner": false,
         "rec": "10-18"
       },
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-20T20:19:48Z"
+  "updatedAt": "2026-12-20T20:23:50Z"
 }
