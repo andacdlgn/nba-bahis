@@ -141,15 +141,15 @@
       "start": "2026-12-21T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:23 - 3rd",
+      "detail": "31.5 - 3rd",
       "period": 3,
-      "clock": "2:23",
+      "clock": "31.5",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ATL",
         "name": "Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": 78,
+        "score": 81,
         "winner": false,
         "rec": "17-10"
       },
@@ -157,7 +157,7 @@
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 80,
+        "score": 89,
         "winner": false,
         "rec": "14-13"
       },
@@ -168,15 +168,15 @@
       "start": "2026-12-21T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:38 - 3rd",
+      "detail": "2:50 - 3rd",
       "period": 3,
-      "clock": "3:38",
+      "clock": "2:50",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 58,
+        "score": 60,
         "winner": false,
         "rec": "8-21"
       },
@@ -184,7 +184,7 @@
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 76,
+        "score": 78,
         "winner": false,
         "rec": "23-6"
       },
@@ -195,15 +195,15 @@
       "start": "2026-12-21T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "End of 1st",
-      "period": 1,
-      "clock": "0.0",
-      "typeName": "STATUS_END_PERIOD",
+      "detail": "9:37 - 2nd",
+      "period": 2,
+      "clock": "9:37",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "BOS",
         "name": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "score": 33,
+        "score": 39,
         "winner": false,
         "rec": "20-8"
       },
@@ -211,7 +211,7 @@
         "abbr": "DET",
         "name": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "score": 37,
+        "score": 42,
         "winner": false,
         "rec": "16-11"
       },
@@ -222,15 +222,15 @@
       "start": "2026-12-21T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:29 - 2nd",
+      "detail": "5:30 - 2nd",
       "period": 2,
-      "clock": "7:29",
+      "clock": "5:30",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIL",
         "name": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "score": 34,
+        "score": 37,
         "winner": false,
         "rec": "5-24"
       },
@@ -238,7 +238,7 @@
         "abbr": "GS",
         "name": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 31,
+        "score": 36,
         "winner": false,
         "rec": "14-13"
       },
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T01:46:23Z"
+  "updatedAt": "2026-12-21T01:50:25Z"
 }
