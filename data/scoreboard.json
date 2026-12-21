@@ -1,276 +1,276 @@
 {
-  "day": "20261220",
+  "day": "20261221",
   "games": [
     {
-      "id": "401910149",
-      "start": "2026-12-20T20:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
+      "id": "401910159",
+      "start": "2026-12-22T00:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 7:00 PM EST",
+      "period": 0,
       "clock": "0.0",
-      "typeName": "STATUS_FINAL",
+      "typeName": "STATUS_SCHEDULED",
       "home": {
-        "abbr": "BKN",
-        "name": "Nets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 105,
-        "winner": true,
-        "rec": "10-18"
+        "abbr": "CHA",
+        "name": "Hornets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+        "score": 0,
+        "winner": false,
+        "rec": "9-18"
       },
       "away": {
-        "abbr": "WSH",
-        "name": "Wizards",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "score": 102,
+        "abbr": "PHI",
+        "name": "76ers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+        "score": 0,
         "winner": false,
-        "rec": "10-19"
+        "rec": "19-9"
       },
       "seasonType": 2
     },
     {
-      "id": "401910150",
-      "start": "2026-12-20T20:30Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
+      "id": "401910160",
+      "start": "2026-12-22T00:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 7:00 PM EST",
+      "period": 0,
       "clock": "0.0",
-      "typeName": "STATUS_FINAL",
-      "home": {
-        "abbr": "TOR",
-        "name": "Raptors",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "score": 108,
-        "winner": true,
-        "rec": "12-16"
-      },
-      "away": {
-        "abbr": "HOU",
-        "name": "Rockets",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 106,
-        "winner": false,
-        "rec": "21-8"
-      },
-      "seasonType": 2
-    },
-    {
-      "id": "401910151",
-      "start": "2026-12-20T21:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
-      "clock": "0.0",
-      "typeName": "STATUS_FINAL",
-      "home": {
-        "abbr": "MEM",
-        "name": "Grizzlies",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": 96,
-        "winner": false,
-        "rec": "19-11"
-      },
-      "away": {
-        "abbr": "PHX",
-        "name": "Suns",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "score": 105,
-        "winner": true,
-        "rec": "14-14"
-      },
-      "seasonType": 2
-    },
-    {
-      "id": "401910152",
-      "start": "2026-12-20T23:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
-      "clock": "0.0",
-      "typeName": "STATUS_FINAL",
+      "typeName": "STATUS_SCHEDULED",
       "home": {
         "abbr": "CLE",
         "name": "Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "score": 119,
-        "winner": true,
+        "score": 0,
+        "winner": false,
         "rec": "12-17"
       },
       "away": {
-        "abbr": "UTAH",
-        "name": "Jazz",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "score": 115,
+        "abbr": "NY",
+        "name": "Knicks",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "score": 0,
         "winner": false,
-        "rec": "7-23"
+        "rec": "15-13"
       },
       "seasonType": 2
     },
     {
-      "id": "401910153",
-      "start": "2026-12-20T23:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
+      "id": "401910161",
+      "start": "2026-12-22T00:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 7:00 PM EST",
+      "period": 0,
       "clock": "0.0",
-      "typeName": "STATUS_FINAL",
+      "typeName": "STATUS_SCHEDULED",
       "home": {
-        "abbr": "MIA",
-        "name": "Heat",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "score": 119,
-        "winner": true,
-        "rec": "19-9"
+        "abbr": "ORL",
+        "name": "Magic",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "score": 0,
+        "winner": false,
+        "rec": "14-13"
       },
       "away": {
         "abbr": "SAC",
         "name": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "score": 107,
+        "score": 0,
         "winner": false,
         "rec": "4-23"
       },
       "seasonType": 2
     },
     {
-      "id": "401910154",
-      "start": "2026-12-21T00:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
+      "id": "401910162",
+      "start": "2026-12-22T00:30Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 7:30 PM EST",
+      "period": 0,
       "clock": "0.0",
-      "typeName": "STATUS_FINAL",
+      "typeName": "STATUS_SCHEDULED",
       "home": {
-        "abbr": "ATL",
-        "name": "Hawks",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": 110,
+        "abbr": "BKN",
+        "name": "Nets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "score": 0,
         "winner": false,
-        "rec": "17-11"
+        "rec": "10-18"
       },
       "away": {
-        "abbr": "OKC",
-        "name": "Thunder",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 120,
-        "winner": true,
-        "rec": "15-13"
+        "abbr": "POR",
+        "name": "Trail Blazers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "score": 0,
+        "winner": false,
+        "rec": "17-11"
       },
       "seasonType": 2
     },
     {
-      "id": "401910155",
-      "start": "2026-12-21T00:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
+      "id": "401910163",
+      "start": "2026-12-22T00:30Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 7:30 PM EST",
+      "period": 0,
       "clock": "0.0",
-      "typeName": "STATUS_FINAL",
+      "typeName": "STATUS_SCHEDULED",
+      "home": {
+        "abbr": "MIA",
+        "name": "Heat",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "score": 0,
+        "winner": false,
+        "rec": "19-9"
+      },
+      "away": {
+        "abbr": "CHI",
+        "name": "Bulls",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "score": 0,
+        "winner": false,
+        "rec": "12-16"
+      },
+      "seasonType": 2
+    },
+    {
+      "id": "401910164",
+      "start": "2026-12-22T01:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 8:00 PM EST",
+      "period": 0,
+      "clock": "0.0",
+      "typeName": "STATUS_SCHEDULED",
+      "home": {
+        "abbr": "MIN",
+        "name": "Timberwolves",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "score": 0,
+        "winner": false,
+        "rec": "20-9"
+      },
+      "away": {
+        "abbr": "PHX",
+        "name": "Suns",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "score": 0,
+        "winner": false,
+        "rec": "14-14"
+      },
+      "seasonType": 2
+    },
+    {
+      "id": "401910165",
+      "start": "2026-12-22T01:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 8:00 PM EST",
+      "period": 0,
+      "clock": "0.0",
+      "typeName": "STATUS_SCHEDULED",
       "home": {
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 96,
+        "score": 0,
         "winner": false,
         "rec": "8-22"
       },
       "away": {
+        "abbr": "MEM",
+        "name": "Grizzlies",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "score": 0,
+        "winner": false,
+        "rec": "19-11"
+      },
+      "seasonType": 2
+    },
+    {
+      "id": "401910166",
+      "start": "2026-12-22T01:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 8:00 PM EST",
+      "period": 0,
+      "clock": "0.0",
+      "typeName": "STATUS_SCHEDULED",
+      "home": {
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 109,
-        "winner": true,
+        "score": 0,
+        "winner": false,
         "rec": "24-6"
       },
-      "seasonType": 2
-    },
-    {
-      "id": "401910156",
-      "start": "2026-12-21T01:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
-      "clock": "12:00",
-      "typeName": "STATUS_FINAL",
-      "home": {
-        "abbr": "BOS",
-        "name": "Celtics",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "score": 118,
-        "winner": true,
-        "rec": "21-8"
-      },
       "away": {
-        "abbr": "DET",
-        "name": "Pistons",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "score": 115,
-        "winner": false,
-        "rec": "16-12"
-      },
-      "seasonType": 2
-    },
-    {
-      "id": "401910157",
-      "start": "2026-12-21T01:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
-      "clock": "0.0",
-      "typeName": "STATUS_FINAL",
-      "home": {
         "abbr": "MIL",
         "name": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "score": 101,
+        "score": 0,
         "winner": false,
         "rec": "5-25"
-      },
-      "away": {
-        "abbr": "GS",
-        "name": "Warriors",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 116,
-        "winner": true,
-        "rec": "15-13"
       },
       "seasonType": 2
     },
     {
-      "id": "401910158",
-      "start": "2026-12-21T03:00Z",
-      "state": "post",
-      "completed": true,
-      "detail": "Final",
-      "period": 4,
-      "clock": "12:00",
-      "typeName": "STATUS_FINAL",
+      "id": "401910167",
+      "start": "2026-12-22T03:00Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 10:00 PM EST",
+      "period": 0,
+      "clock": "0.0",
+      "typeName": "STATUS_SCHEDULED",
       "home": {
-        "abbr": "LAC",
-        "name": "Clippers",
-        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 124,
+        "abbr": "LAL",
+        "name": "Lakers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "score": 0,
         "winner": false,
-        "rec": "5-22"
+        "rec": "22-6"
       },
       "away": {
         "abbr": "IND",
         "name": "Pacers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "score": 132,
-        "winner": true,
+        "score": 0,
+        "winner": false,
         "rec": "12-16"
+      },
+      "seasonType": 2
+    },
+    {
+      "id": "401910168",
+      "start": "2026-12-22T03:30Z",
+      "state": "pre",
+      "completed": false,
+      "detail": "12/21 - 10:30 PM EST",
+      "period": 0,
+      "clock": "0.0",
+      "typeName": "STATUS_SCHEDULED",
+      "home": {
+        "abbr": "LAC",
+        "name": "Clippers",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "score": 0,
+        "winner": false,
+        "rec": "5-22"
+      },
+      "away": {
+        "abbr": "DEN",
+        "name": "Nuggets",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "score": 0,
+        "winner": false,
+        "rec": "14-12"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T15:27:01Z"
+  "updatedAt": "2026-12-21T23:01:50Z"
 }
