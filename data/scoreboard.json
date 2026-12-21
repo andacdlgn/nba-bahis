@@ -249,10 +249,10 @@
       "start": "2026-12-21T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "36.5 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "36.5",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T04:07:31Z"
+  "updatedAt": "2026-12-21T04:11:33Z"
 }
