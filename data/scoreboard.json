@@ -249,10 +249,10 @@
       "start": "2026-12-21T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "0.0 - 3rd",
+      "detail": "End of 3rd",
       "period": 3,
       "clock": "0.0",
-      "typeName": "STATUS_IN_PROGRESS",
+      "typeName": "STATUS_END_PERIOD",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T04:51:44Z"
+  "updatedAt": "2026-12-21T04:55:45Z"
 }
