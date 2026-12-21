@@ -249,9 +249,9 @@
       "start": "2026-12-21T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:05 - 2nd",
+      "detail": "6:09 - 2nd",
       "period": 2,
-      "clock": "7:05",
+      "clock": "6:09",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAC",
@@ -265,12 +265,12 @@
         "abbr": "IND",
         "name": "Pacers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "score": 45,
+        "score": 50,
         "winner": false,
         "rec": "11-16"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T03:51:26Z"
+  "updatedAt": "2026-12-21T03:55:27Z"
 }
