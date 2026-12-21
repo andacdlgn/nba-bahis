@@ -249,15 +249,15 @@
       "start": "2026-12-21T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:46 - 2nd",
+      "detail": "36.5 - 2nd",
       "period": 2,
-      "clock": "1:46",
+      "clock": "36.5",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 60,
+        "score": 67,
         "winner": false,
         "rec": "5-21"
       },
@@ -265,12 +265,12 @@
         "abbr": "IND",
         "name": "Pacers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "score": 63,
+        "score": 67,
         "winner": false,
         "rec": "11-16"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T04:03:30Z"
+  "updatedAt": "2026-12-21T04:07:31Z"
 }
