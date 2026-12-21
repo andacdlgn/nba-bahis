@@ -195,15 +195,15 @@
       "start": "2026-12-21T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:32 - 3rd",
+      "detail": "2:27 - 3rd",
       "period": 3,
-      "clock": "3:32",
+      "clock": "2:27",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "BOS",
         "name": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "score": 88,
+        "score": 90,
         "winner": false,
         "rec": "20-8"
       },
@@ -222,15 +222,15 @@
       "start": "2026-12-21T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "4:19 - 3rd",
+      "detail": "2:15 - 3rd",
       "period": 3,
-      "clock": "4:19",
+      "clock": "2:15",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIL",
         "name": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "score": 67,
+        "score": 72,
         "winner": false,
         "rec": "5-24"
       },
@@ -238,7 +238,7 @@
         "abbr": "GS",
         "name": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 71,
+        "score": 77,
         "winner": false,
         "rec": "14-13"
       },
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T02:43:00Z"
+  "updatedAt": "2026-12-21T02:47:02Z"
 }
