@@ -87,9 +87,9 @@
       "start": "2026-12-20T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:10 - 4th",
+      "detail": "7:08 - 4th",
       "period": 4,
-      "clock": "8:10",
+      "clock": "7:08",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "CLE",
@@ -114,15 +114,15 @@
       "start": "2026-12-20T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:16 - 4th",
+      "detail": "5:43 - 4th",
       "period": 4,
-      "clock": "7:16",
+      "clock": "5:43",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIA",
         "name": "Heat",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "score": 109,
+        "score": 110,
         "winner": false,
         "rec": "18-9"
       },
@@ -130,7 +130,7 @@
         "abbr": "SAC",
         "name": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "score": 92,
+        "score": 97,
         "winner": false,
         "rec": "4-22"
       },
@@ -141,10 +141,10 @@
       "start": "2026-12-21T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2.7 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "2.7",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "ATL",
         "name": "Hawks",
@@ -157,7 +157,7 @@
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 53,
+        "score": 54,
         "winner": false,
         "rec": "14-13"
       },
@@ -168,15 +168,15 @@
       "start": "2026-12-21T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:44 - 2nd",
+      "detail": "56.7 - 2nd",
       "period": 2,
-      "clock": "2:44",
+      "clock": "56.7",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 43,
+        "score": 47,
         "winner": false,
         "rec": "8-21"
       },
@@ -220,12 +220,12 @@
     {
       "id": "401910157",
       "start": "2026-12-21T01:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "12/20 - 8:00 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "11:56 - 1st",
+      "period": 1,
+      "clock": "11:56",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIL",
         "name": "Bucks",
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T01:06:04Z"
+  "updatedAt": "2026-12-21T01:10:06Z"
 }
