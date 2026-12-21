@@ -114,10 +114,10 @@
       "start": "2026-12-20T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "Halftime",
-      "period": 2,
-      "clock": "0.0",
-      "typeName": "STATUS_HALFTIME",
+      "detail": "10:53 - 3rd",
+      "period": 3,
+      "clock": "10:53",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIA",
         "name": "Heat",
@@ -141,9 +141,9 @@
       "start": "2026-12-21T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:15 - 1st",
+      "detail": "6:41 - 1st",
       "period": 1,
-      "clock": "8:15",
+      "clock": "6:41",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ATL",
@@ -157,7 +157,7 @@
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 12,
+        "score": 17,
         "winner": false,
         "rec": "14-13"
       },
@@ -168,15 +168,15 @@
       "start": "2026-12-21T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:55 - 1st",
+      "detail": "6:32 - 1st",
       "period": 1,
-      "clock": "7:55",
+      "clock": "6:32",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 11,
+        "score": 13,
         "winner": false,
         "rec": "8-21"
       },
@@ -184,7 +184,7 @@
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 11,
+        "score": 15,
         "winner": false,
         "rec": "23-6"
       },
@@ -272,5 +272,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-21T00:17:42Z"
+  "updatedAt": "2026-12-21T00:21:44Z"
 }
