@@ -60,9 +60,9 @@
       "start": "2026-12-23T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "11:40 - 2nd",
+      "detail": "8:47 - 2nd",
       "period": 2,
-      "clock": "11:40",
+      "clock": "8:47",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "GS",
@@ -76,12 +76,12 @@
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "score": 34,
+        "score": 41,
         "winner": false,
         "rec": "16-11"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-23T04:18:30Z"
+  "updatedAt": "2026-12-23T04:22:32Z"
 }
