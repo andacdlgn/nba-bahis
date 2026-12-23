@@ -60,9 +60,9 @@
       "start": "2026-12-23T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "0.1 - 3rd",
-      "period": 3,
-      "clock": "0.1",
+      "detail": "11:57 - 4th",
+      "period": 4,
+      "clock": "11:57",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "GS",
@@ -83,5 +83,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-23T05:30:52Z"
+  "updatedAt": "2026-12-23T05:34:53Z"
 }
