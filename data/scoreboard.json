@@ -60,15 +60,15 @@
       "start": "2026-12-23T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "2:43 - 2nd",
+      "detail": "41.4 - 2nd",
       "period": 2,
-      "clock": "2:43",
+      "clock": "41.4",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "GS",
         "name": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 48,
+        "score": 56,
         "winner": false,
         "rec": "15-13"
       },
@@ -76,12 +76,12 @@
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "score": 57,
+        "score": 63,
         "winner": false,
         "rec": "16-11"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-23T04:38:38Z"
+  "updatedAt": "2026-12-23T04:42:39Z"
 }
