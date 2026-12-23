@@ -60,10 +60,10 @@
       "start": "2026-12-23T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "End of 1st",
-      "period": 1,
-      "clock": "0.0",
-      "typeName": "STATUS_END_PERIOD",
+      "detail": "11:40 - 2nd",
+      "period": 2,
+      "clock": "11:40",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "GS",
         "name": "Warriors",
@@ -83,5 +83,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-23T04:14:28Z"
+  "updatedAt": "2026-12-23T04:18:30Z"
 }
