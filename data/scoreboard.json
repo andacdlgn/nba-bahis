@@ -33,9 +33,9 @@
       "start": "2026-12-23T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:05 - 4th",
+      "detail": "2:21 - 4th",
       "period": 4,
-      "clock": "3:05",
+      "clock": "2:21",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "OKC",
@@ -83,5 +83,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-23T03:30:13Z"
+  "updatedAt": "2026-12-23T03:34:15Z"
 }
