@@ -33,10 +33,10 @@
       "start": "2026-12-23T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "End of 3rd",
-      "period": 3,
-      "clock": "0.0",
-      "typeName": "STATUS_END_PERIOD",
+      "detail": "11:27 - 4th",
+      "period": 4,
+      "clock": "11:27",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "OKC",
         "name": "Thunder",
@@ -83,5 +83,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-23T03:02:04Z"
+  "updatedAt": "2026-12-23T03:06:05Z"
 }
