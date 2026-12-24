@@ -328,27 +328,27 @@
     {
       "id": "401910184",
       "start": "2026-12-24T03:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "1:32 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "1:32",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 102,
+        "score": 110,
         "winner": false,
-        "rec": "23-6"
+        "rec": "23-7"
       },
       "away": {
         "abbr": "DEN",
         "name": "Nuggets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
         "score": 132,
-        "winner": false,
-        "rec": "15-12"
+        "winner": true,
+        "rec": "16-12"
       },
       "seasonType": 2
     },
@@ -357,15 +357,15 @@
       "start": "2026-12-24T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:50 - 4th",
+      "detail": "56.0 - 4th",
       "period": 4,
-      "clock": "1:50",
+      "clock": "56.0",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SAC",
         "name": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "score": 105,
+        "score": 109,
         "winner": false,
         "rec": "4-24"
       },
@@ -373,7 +373,7 @@
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "score": 110,
+        "score": 115,
         "winner": false,
         "rec": "17-11"
       },
@@ -384,15 +384,15 @@
       "start": "2026-12-24T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "10:08 - 4th",
+      "detail": "9:10 - 4th",
       "period": 4,
-      "clock": "10:08",
+      "clock": "9:10",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 94,
+        "score": 96,
         "winner": false,
         "rec": "5-23"
       },
@@ -400,12 +400,12 @@
         "abbr": "GS",
         "name": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 77,
+        "score": 82,
         "winner": false,
         "rec": "15-14"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-24T05:29:56Z"
+  "updatedAt": "2026-12-24T05:33:57Z"
 }
