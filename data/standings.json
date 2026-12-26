@@ -145,15 +145,15 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "color": "#0e2240",
       "altColor": "#fec524",
-      "wins": 16,
+      "wins": 17,
       "losses": 12,
       "seed": 7,
-      "gb": "8.5",
-      "pct": 0.571,
-      "streak": "W2",
-      "last10": "5-5",
+      "gb": "8",
+      "pct": 0.586,
+      "streak": "W3",
+      "last10": "6-4",
       "home": "5-6",
-      "road": "10-6"
+      "road": "11-6"
     },
     {
       "id": "8",
@@ -184,13 +184,13 @@
       "color": "#fdb927",
       "altColor": "#1d428a",
       "wins": 15,
-      "losses": 15,
-      "seed": 10,
-      "gb": "10.5",
-      "pct": 0.5,
-      "streak": "L2",
+      "losses": 16,
+      "seed": 11,
+      "gb": "11",
+      "pct": 0.484,
+      "streak": "L3",
       "last10": "4-6",
-      "home": "10-3",
+      "home": "10-4",
       "road": "5-12"
     },
     {
@@ -451,7 +451,7 @@
       "altColor": "#e56020",
       "wins": 15,
       "losses": 15,
-      "seed": 11,
+      "seed": 10,
       "gb": "10.5",
       "pct": 0.5,
       "streak": "L1",
@@ -574,5 +574,5 @@
       "road": "5-11"
     }
   ],
-  "updatedAt": "2026-12-26T03:40:35Z"
+  "updatedAt": "2026-12-26T13:07:16Z"
 }
