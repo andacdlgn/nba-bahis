@@ -87,10 +87,10 @@
       "start": "2026-12-26T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "48.5 - 3rd",
+      "detail": "End of 3rd",
       "period": 3,
-      "clock": "48.5",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.1",
+      "typeName": "STATUS_END_PERIOD",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
@@ -137,5 +137,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-26T02:52:17Z"
+  "updatedAt": "2026-12-26T02:56:19Z"
 }
