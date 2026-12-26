@@ -60,9 +60,9 @@
       "start": "2026-12-26T22:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:31 - 3rd",
+      "detail": "6:27 - 3rd",
       "period": 3,
-      "clock": "7:31",
+      "clock": "6:27",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "UTAH",
@@ -76,7 +76,7 @@
         "abbr": "IND",
         "name": "Pacers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "score": 76,
+        "score": 80,
         "winner": false,
         "rec": "13-17"
       },
@@ -87,15 +87,15 @@
       "start": "2026-12-26T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "30.3 - 1st",
+      "detail": "End of 1st",
       "period": 1,
-      "clock": "30.3",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_END_PERIOD",
       "home": {
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 24,
+        "score": 28,
         "winner": false,
         "rec": "11-19"
       },
@@ -103,7 +103,7 @@
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 25,
+        "score": 27,
         "winner": false,
         "rec": "8-24"
       },
@@ -218,5 +218,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-26T23:35:28Z"
+  "updatedAt": "2026-12-26T23:39:30Z"
 }
