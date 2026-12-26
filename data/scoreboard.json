@@ -87,15 +87,15 @@
       "start": "2026-12-26T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:13 - 4th",
+      "detail": "14.9 - 4th",
       "period": 4,
-      "clock": "1:13",
+      "clock": "14.9",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIN",
         "name": "Timberwolves",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "score": 104,
+        "score": 107,
         "winner": false,
         "rec": "21-10"
       },
@@ -103,7 +103,7 @@
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 109,
+        "score": 112,
         "winner": false,
         "rec": "16-14"
       },
@@ -137,5 +137,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-26T03:28:30Z"
+  "updatedAt": "2026-12-26T03:32:32Z"
 }
