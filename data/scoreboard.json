@@ -33,9 +33,9 @@
       "start": "2026-12-26T20:30Z",
       "state": "in",
       "completed": false,
-      "detail": "19.2 - 4th",
+      "detail": "10.3 - 4th",
       "period": 4,
-      "clock": "19.2",
+      "clock": "10.3",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ATL",
@@ -60,15 +60,15 @@
       "start": "2026-12-26T22:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:15 - 2nd",
+      "detail": "7:03 - 2nd",
       "period": 2,
-      "clock": "8:15",
+      "clock": "7:03",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "UTAH",
         "name": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "score": 23,
+        "score": 28,
         "winner": false,
         "rec": "8-23"
       },
@@ -76,7 +76,7 @@
         "abbr": "IND",
         "name": "Pacers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-        "score": 38,
+        "score": 40,
         "winner": false,
         "rec": "13-17"
       },
@@ -218,5 +218,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-26T22:47:08Z"
+  "updatedAt": "2026-12-26T22:51:09Z"
 }
