@@ -33,10 +33,10 @@
       "start": "2026-12-26T20:30Z",
       "state": "in",
       "completed": false,
-      "detail": "Halftime",
-      "period": 2,
-      "clock": "0.0",
-      "typeName": "STATUS_HALFTIME",
+      "detail": "11:02 - 3rd",
+      "period": 3,
+      "clock": "11:02",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ATL",
         "name": "Hawks",
@@ -218,5 +218,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-26T21:34:40Z"
+  "updatedAt": "2026-12-26T21:50:43Z"
 }
