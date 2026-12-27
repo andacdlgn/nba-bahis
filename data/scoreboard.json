@@ -6,15 +6,15 @@
       "start": "2026-12-27T20:30Z",
       "state": "in",
       "completed": false,
-      "detail": "9:59 - 3rd",
+      "detail": "7:59 - 3rd",
       "period": 3,
-      "clock": "9:59",
+      "clock": "7:59",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 60,
+        "score": 69,
         "winner": false,
         "rec": "22-8"
       },
@@ -22,7 +22,7 @@
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 58,
+        "score": 62,
         "winner": false,
         "rec": "17-14"
       },
@@ -326,5 +326,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T21:59:40Z"
+  "updatedAt": "2026-12-27T22:03:42Z"
 }
