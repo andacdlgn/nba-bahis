@@ -114,9 +114,9 @@
       "start": "2026-12-27T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "10:01 - 4th",
+      "detail": "9:55 - 4th",
       "period": 4,
-      "clock": "10:01",
+      "clock": "9:55",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ORL",
@@ -141,9 +141,9 @@
       "start": "2026-12-27T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:26 - 2nd",
+      "detail": "3:09 - 2nd",
       "period": 2,
-      "clock": "3:26",
+      "clock": "3:09",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "CHI",
@@ -157,7 +157,7 @@
         "abbr": "DET",
         "name": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "score": 50,
+        "score": 53,
         "winner": false,
         "rec": "17-13"
       },
@@ -218,5 +218,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T02:00:30Z"
+  "updatedAt": "2026-12-27T02:00:44Z"
 }
