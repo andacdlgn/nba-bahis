@@ -62,7 +62,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "UTAH",
@@ -87,15 +87,15 @@
       "start": "2026-12-26T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:03 - 3rd",
+      "detail": "5.9 - 3rd",
       "period": 3,
-      "clock": "2:03",
+      "clock": "5.9",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 77,
+        "score": 81,
         "winner": false,
         "rec": "11-19"
       },
@@ -103,7 +103,7 @@
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 72,
+        "score": 75,
         "winner": false,
         "rec": "8-24"
       },
@@ -114,9 +114,9 @@
       "start": "2026-12-27T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "9:51 - 2nd",
+      "detail": "8:39 - 2nd",
       "period": 2,
-      "clock": "9:51",
+      "clock": "8:39",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ORL",
@@ -130,7 +130,7 @@
         "abbr": "TOR",
         "name": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "score": 27,
+        "score": 31,
         "winner": false,
         "rec": "12-18"
       },
@@ -218,5 +218,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T00:47:59Z"
+  "updatedAt": "2026-12-27T00:52:01Z"
 }
