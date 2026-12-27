@@ -87,9 +87,9 @@
       "start": "2026-12-26T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:54 - 3rd",
+      "detail": "5:12 - 3rd",
       "period": 3,
-      "clock": "6:54",
+      "clock": "5:12",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "BKN",
@@ -114,9 +114,9 @@
       "start": "2026-12-27T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:46 - 1st",
+      "detail": "22.8 - 1st",
       "period": 1,
-      "clock": "1:46",
+      "clock": "22.8",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ORL",
@@ -130,7 +130,7 @@
         "abbr": "TOR",
         "name": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "score": 18,
+        "score": 22,
         "winner": false,
         "rec": "12-18"
       },
@@ -218,5 +218,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T00:35:54Z"
+  "updatedAt": "2026-12-27T00:39:56Z"
 }
