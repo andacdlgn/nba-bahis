@@ -195,9 +195,9 @@
       "start": "2026-12-27T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "8:21 - 2nd",
+      "detail": "8:18 - 2nd",
       "period": 2,
-      "clock": "8:21",
+      "clock": "8:18",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAC",
@@ -211,12 +211,12 @@
         "abbr": "MEM",
         "name": "Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": 45,
+        "score": 46,
         "winner": false,
         "rec": "21-11"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T04:17:36Z"
+  "updatedAt": "2026-12-27T04:21:37Z"
 }
