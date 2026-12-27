@@ -6,15 +6,15 @@
       "start": "2026-12-27T20:30Z",
       "state": "in",
       "completed": false,
-      "detail": "8:34 - 2nd",
+      "detail": "7:29 - 2nd",
       "period": 2,
-      "clock": "8:34",
+      "clock": "7:29",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 32,
+        "score": 35,
         "winner": false,
         "rec": "22-8"
       },
@@ -326,5 +326,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T21:15:25Z"
+  "updatedAt": "2026-12-27T21:19:27Z"
 }
