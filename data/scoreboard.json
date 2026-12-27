@@ -195,15 +195,15 @@
       "start": "2026-12-27T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "9:50 - 2nd",
+      "detail": "8:21 - 2nd",
       "period": 2,
-      "clock": "9:50",
+      "clock": "8:21",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 22,
+        "score": 27,
         "winner": false,
         "rec": "6-23"
       },
@@ -211,12 +211,12 @@
         "abbr": "MEM",
         "name": "Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": 40,
+        "score": 45,
         "winner": false,
         "rec": "21-11"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T04:13:35Z"
+  "updatedAt": "2026-12-27T04:17:36Z"
 }
