@@ -195,9 +195,9 @@
       "start": "2026-12-27T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "34.4 - 1st",
-      "period": 1,
-      "clock": "34.4",
+      "detail": "11:39 - 2nd",
+      "period": 2,
+      "clock": "11:39",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAC",
@@ -218,5 +218,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T04:05:32Z"
+  "updatedAt": "2026-12-27T04:09:33Z"
 }
