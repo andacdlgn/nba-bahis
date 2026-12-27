@@ -6,9 +6,9 @@
       "start": "2026-12-27T20:30Z",
       "state": "in",
       "completed": false,
-      "detail": "0.0 - 1st",
-      "period": 1,
-      "clock": "0.0",
+      "detail": "11:16 - 2nd",
+      "period": 2,
+      "clock": "11:16",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "HOU",
@@ -326,5 +326,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T21:07:22Z"
+  "updatedAt": "2026-12-27T21:11:23Z"
 }
