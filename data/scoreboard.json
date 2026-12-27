@@ -87,15 +87,15 @@
       "start": "2026-12-26T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:50 - 4th",
+      "detail": "5:23 - 4th",
       "period": 4,
-      "clock": "6:50",
+      "clock": "5:23",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 90,
+        "score": 98,
         "winner": false,
         "rec": "11-19"
       },
@@ -103,7 +103,7 @@
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 89,
+        "score": 91,
         "winner": false,
         "rec": "8-24"
       },
@@ -114,9 +114,9 @@
       "start": "2026-12-27T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:21 - 2nd",
+      "detail": "13.1 - 2nd",
       "period": 2,
-      "clock": "2:21",
+      "clock": "13.1",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "ORL",
@@ -130,7 +130,7 @@
         "abbr": "TOR",
         "name": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "score": 47,
+        "score": 53,
         "winner": false,
         "rec": "12-18"
       },
@@ -139,12 +139,12 @@
     {
       "id": "401910192",
       "start": "2026-12-27T01:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "12/26 - 8:00 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "11:27 - 1st",
+      "period": 1,
+      "clock": "11:27",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "CHI",
         "name": "Bulls",
@@ -166,17 +166,17 @@
     {
       "id": "401910193",
       "start": "2026-12-27T01:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "12/26 - 8:00 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "10:40 - 1st",
+      "period": 1,
+      "clock": "10:40",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "score": 0,
+        "score": 4,
         "winner": false,
         "rec": "18-11"
       },
@@ -218,5 +218,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-27T01:08:08Z"
+  "updatedAt": "2026-12-27T01:12:09Z"
 }
