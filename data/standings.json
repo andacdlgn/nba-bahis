@@ -317,14 +317,14 @@
       "color": "#00471b",
       "altColor": "#eee1c6",
       "wins": 5,
-      "losses": 27,
+      "losses": 28,
       "seed": 15,
-      "gb": "18.5",
-      "pct": 0.156,
-      "streak": "L9",
-      "last10": "1-9",
+      "gb": "19",
+      "pct": 0.152,
+      "streak": "L10",
+      "last10": "0-10",
       "home": "4-13",
-      "road": "1-14"
+      "road": "1-15"
     },
     {
       "id": "16",
@@ -411,14 +411,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
       "color": "#0150b5",
       "altColor": "#9ca0a3",
-      "wins": 16,
+      "wins": 17,
       "losses": 14,
       "seed": 6,
-      "gb": "6.5",
-      "pct": 0.533,
-      "streak": "W1",
+      "gb": "6",
+      "pct": 0.548,
+      "streak": "W2",
       "last10": "6-4",
-      "home": "4-9",
+      "home": "5-9",
       "road": "12-5"
     },
     {
@@ -574,5 +574,5 @@
       "road": "5-12"
     }
   ],
-  "updatedAt": "2026-12-28T01:24:59Z"
+  "updatedAt": "2026-12-28T01:29:00Z"
 }
