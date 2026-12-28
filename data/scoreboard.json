@@ -33,15 +33,15 @@
       "start": "2026-12-27T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "57.2 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "57.2",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.1",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "CLE",
         "name": "Cavaliers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-        "score": 51,
+        "score": 53,
         "winner": false,
         "rec": "14-17"
       },
@@ -49,7 +49,7 @@
         "abbr": "WSH",
         "name": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "score": 50,
+        "score": 52,
         "winner": false,
         "rec": "12-20"
       },
@@ -60,10 +60,10 @@
       "start": "2026-12-27T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "27.8 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "27.8",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "MIA",
         "name": "Heat",
@@ -87,9 +87,9 @@
       "start": "2026-12-27T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:08 - 2nd",
+      "detail": "1:31 - 2nd",
       "period": 2,
-      "clock": "3:08",
+      "clock": "1:31",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NY",
@@ -103,7 +103,7 @@
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 52,
+        "score": 57,
         "winner": false,
         "rec": "12-19"
       },
@@ -114,10 +114,10 @@
       "start": "2026-12-27T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3.5 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "3.5",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "ORL",
         "name": "Magic",
@@ -130,7 +130,7 @@
         "abbr": "MIL",
         "name": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "score": 45,
+        "score": 47,
         "winner": false,
         "rec": "5-27"
       },
@@ -166,12 +166,12 @@
     {
       "id": "401910201",
       "start": "2026-12-28T00:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "12/27 - 7:00 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "10:56 - 1st",
+      "period": 1,
+      "clock": "10:56",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DET",
         "name": "Pistons",
@@ -184,7 +184,7 @@
         "abbr": "POR",
         "name": "Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": 0,
+        "score": 3,
         "winner": false,
         "rec": "17-14"
       },
@@ -193,17 +193,17 @@
     {
       "id": "401910202",
       "start": "2026-12-28T00:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "12/27 - 7:00 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "10:19 - 1st",
+      "period": 1,
+      "clock": "10:19",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 0,
+        "score": 3,
         "winner": false,
         "rec": "27-6"
       },
@@ -211,7 +211,7 @@
         "abbr": "ATL",
         "name": "Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": 0,
+        "score": 2,
         "winner": false,
         "rec": "18-12"
       },
@@ -326,5 +326,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-28T00:08:28Z"
+  "updatedAt": "2026-12-28T00:12:30Z"
 }
