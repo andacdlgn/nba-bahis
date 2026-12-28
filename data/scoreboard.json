@@ -87,15 +87,15 @@
       "start": "2026-12-27T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:31 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "1:31",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.1",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "NY",
         "name": "Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "score": 54,
+        "score": 56,
         "winner": false,
         "rec": "15-16"
       },
@@ -103,7 +103,7 @@
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 57,
+        "score": 60,
         "winner": false,
         "rec": "12-19"
       },
@@ -168,15 +168,15 @@
       "start": "2026-12-28T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "10:56 - 1st",
+      "detail": "8:53 - 1st",
       "period": 1,
-      "clock": "10:56",
+      "clock": "8:53",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DET",
         "name": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "score": 0,
+        "score": 4,
         "winner": false,
         "rec": "18-13"
       },
@@ -184,7 +184,7 @@
         "abbr": "POR",
         "name": "Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": 3,
+        "score": 4,
         "winner": false,
         "rec": "17-14"
       },
@@ -195,15 +195,15 @@
       "start": "2026-12-28T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "10:19 - 1st",
+      "detail": "6:35 - 1st",
       "period": 1,
-      "clock": "10:19",
+      "clock": "6:35",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 3,
+        "score": 8,
         "winner": false,
         "rec": "27-6"
       },
@@ -211,7 +211,7 @@
         "abbr": "ATL",
         "name": "Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": 2,
+        "score": 6,
         "winner": false,
         "rec": "18-12"
       },
@@ -326,5 +326,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-28T00:12:30Z"
+  "updatedAt": "2026-12-28T00:16:31Z"
 }
