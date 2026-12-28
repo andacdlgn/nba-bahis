@@ -276,15 +276,15 @@
       "start": "2026-12-28T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "4:33 - 4th",
+      "detail": "3:13 - 4th",
       "period": 4,
-      "clock": "4:33",
+      "clock": "3:13",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 104,
+        "score": 106,
         "winner": false,
         "rec": "6-24"
       },
@@ -292,7 +292,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 105,
+        "score": 112,
         "winner": false,
         "rec": "20-11"
       },
@@ -303,9 +303,9 @@
       "start": "2026-12-28T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:11 - 4th",
+      "detail": "6:39 - 4th",
       "period": 4,
-      "clock": "7:11",
+      "clock": "6:39",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAL",
@@ -319,12 +319,12 @@
         "abbr": "MEM",
         "name": "Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": 83,
+        "score": 84,
         "winner": false,
         "rec": "22-11"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-28T04:06:16Z"
+  "updatedAt": "2026-12-28T04:10:17Z"
 }
