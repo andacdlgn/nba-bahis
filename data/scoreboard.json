@@ -60,10 +60,10 @@
       "start": "2026-12-27T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "Halftime",
-      "period": 2,
-      "clock": "0.0",
-      "typeName": "STATUS_HALFTIME",
+      "detail": "12:00 - 3rd",
+      "period": 3,
+      "clock": "12:00",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIA",
         "name": "Heat",
@@ -141,15 +141,15 @@
       "start": "2026-12-27T23:00Z",
       "state": "in",
       "completed": false,
-      "detail": "Halftime",
-      "period": 2,
-      "clock": "0.0",
-      "typeName": "STATUS_HALFTIME",
+      "detail": "10:27 - 3rd",
+      "period": 3,
+      "clock": "10:27",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SAC",
         "name": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "score": 60,
+        "score": 64,
         "winner": false,
         "rec": "4-25"
       },
@@ -157,7 +157,7 @@
         "abbr": "UTAH",
         "name": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "score": 75,
+        "score": 77,
         "winner": false,
         "rec": "8-24"
       },
@@ -168,15 +168,15 @@
       "start": "2026-12-28T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:13 - 1st",
+      "detail": "5:55 - 1st",
       "period": 1,
-      "clock": "7:13",
+      "clock": "5:55",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DET",
         "name": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "score": 12,
+        "score": 14,
         "winner": false,
         "rec": "18-13"
       },
@@ -184,7 +184,7 @@
         "abbr": "POR",
         "name": "Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": 6,
+        "score": 9,
         "winner": false,
         "rec": "17-14"
       },
@@ -195,15 +195,15 @@
       "start": "2026-12-28T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "5:47 - 1st",
+      "detail": "3:37 - 1st",
       "period": 1,
-      "clock": "5:47",
+      "clock": "3:37",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 10,
+        "score": 18,
         "winner": false,
         "rec": "27-6"
       },
@@ -211,7 +211,7 @@
         "abbr": "ATL",
         "name": "Hawks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-        "score": 6,
+        "score": 9,
         "winner": false,
         "rec": "18-12"
       },
@@ -326,5 +326,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-28T00:20:33Z"
+  "updatedAt": "2026-12-28T00:24:35Z"
 }
