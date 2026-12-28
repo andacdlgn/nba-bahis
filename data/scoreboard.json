@@ -224,7 +224,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "DEN",
@@ -247,18 +247,18 @@
     {
       "id": "401910204",
       "start": "2026-12-28T01:30Z",
-      "state": "in",
-      "completed": false,
-      "detail": "50.5 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "50.5",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "GS",
         "name": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 100,
-        "winner": false,
+        "score": 105,
+        "winner": true,
         "rec": "15-16"
       },
       "away": {
@@ -276,15 +276,15 @@
       "start": "2026-12-28T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:59 - 4th",
+      "detail": "7:17 - 4th",
       "period": 4,
-      "clock": "7:59",
+      "clock": "7:17",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 97,
+        "score": 99,
         "winner": false,
         "rec": "6-24"
       },
@@ -303,15 +303,15 @@
       "start": "2026-12-28T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:26 - 3rd",
+      "detail": "End of 3rd",
       "period": 3,
-      "clock": "1:26",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.1",
+      "typeName": "STATUS_END_PERIOD",
       "home": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 82,
+        "score": 85,
         "winner": false,
         "rec": "23-8"
       },
@@ -326,5 +326,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-28T03:54:11Z"
+  "updatedAt": "2026-12-28T03:58:13Z"
 }
