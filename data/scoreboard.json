@@ -168,15 +168,15 @@
       "start": "2026-12-28T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:53 - 1st",
+      "detail": "7:13 - 1st",
       "period": 1,
-      "clock": "8:53",
+      "clock": "7:13",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DET",
         "name": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "score": 4,
+        "score": 12,
         "winner": false,
         "rec": "18-13"
       },
@@ -184,7 +184,7 @@
         "abbr": "POR",
         "name": "Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": 4,
+        "score": 6,
         "winner": false,
         "rec": "17-14"
       },
@@ -195,15 +195,15 @@
       "start": "2026-12-28T00:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:35 - 1st",
+      "detail": "5:47 - 1st",
       "period": 1,
-      "clock": "6:35",
+      "clock": "5:47",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 8,
+        "score": 10,
         "winner": false,
         "rec": "27-6"
       },
@@ -326,5 +326,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-28T00:16:31Z"
+  "updatedAt": "2026-12-28T00:20:33Z"
 }
