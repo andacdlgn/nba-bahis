@@ -274,46 +274,46 @@
     {
       "id": "401910205",
       "start": "2026-12-28T02:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "End of 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "0.1",
-      "typeName": "STATUS_END_PERIOD",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
         "score": 117,
         "winner": false,
-        "rec": "6-24"
+        "rec": "6-25"
       },
       "away": {
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
         "score": 119,
-        "winner": false,
-        "rec": "20-11"
+        "winner": true,
+        "rec": "21-11"
       },
       "seasonType": 2
     },
     {
       "id": "401910206",
       "start": "2026-12-28T02:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "52.2 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "52.2",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 106,
-        "winner": false,
-        "rec": "23-8"
+        "score": 110,
+        "winner": true,
+        "rec": "24-8"
       },
       "away": {
         "abbr": "MEM",
@@ -321,10 +321,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
         "score": 98,
         "winner": false,
-        "rec": "22-11"
+        "rec": "22-12"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-28T04:26:23Z"
+  "updatedAt": "2026-12-28T04:30:25Z"
 }
