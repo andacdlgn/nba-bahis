@@ -195,10 +195,10 @@
       "start": "2026-12-30T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "4.2 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "4.2",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "SAC",
         "name": "Kings",
@@ -211,7 +211,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 60,
+        "score": 62,
         "winner": false,
         "rec": "21-11"
       },
@@ -222,15 +222,15 @@
       "start": "2026-12-30T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "40.7 - 1st",
+      "detail": "End of 1st",
       "period": 1,
-      "clock": "40.7",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_END_PERIOD",
       "home": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 30,
+        "score": 36,
         "winner": false,
         "rec": "24-8"
       },
@@ -238,12 +238,12 @@
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 20,
+        "score": 27,
         "winner": false,
         "rec": "22-9"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-30T04:13:02Z"
+  "updatedAt": "2026-12-30T04:17:03Z"
 }
