@@ -220,19 +220,19 @@
     {
       "id": "401910219",
       "start": "2026-12-30T03:30Z",
-      "state": "in",
-      "completed": false,
-      "detail": "41.1 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "41.1",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
         "score": 131,
-        "winner": false,
-        "rec": "24-8"
+        "winner": true,
+        "rec": "25-8"
       },
       "away": {
         "abbr": "HOU",
@@ -240,10 +240,10 @@
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
         "score": 113,
         "winner": false,
-        "rec": "22-9"
+        "rec": "22-10"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-30T06:09:48Z"
+  "updatedAt": "2026-12-30T06:13:49Z"
 }
