@@ -168,15 +168,15 @@
       "start": "2026-12-30T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:14 - 3rd",
+      "detail": "25.1 - 3rd",
       "period": 3,
-      "clock": "2:14",
+      "clock": "25.1",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "POR",
         "name": "Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": 95,
+        "score": 100,
         "winner": false,
         "rec": "17-15"
       },
@@ -184,7 +184,7 @@
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 83,
+        "score": 92,
         "winner": false,
         "rec": "12-20"
       },
@@ -195,9 +195,9 @@
       "start": "2026-12-30T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "3:00 - 3rd",
+      "detail": "2:48 - 3rd",
       "period": 3,
-      "clock": "3:00",
+      "clock": "2:48",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SAC",
@@ -211,7 +211,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 89,
+        "score": 91,
         "winner": false,
         "rec": "21-11"
       },
@@ -222,10 +222,10 @@
       "start": "2026-12-30T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "4.1 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "4.1",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "LAL",
         "name": "Lakers",
@@ -238,12 +238,12 @@
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 57,
+        "score": 59,
         "winner": false,
         "rec": "22-9"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-30T04:49:15Z"
+  "updatedAt": "2026-12-30T04:53:17Z"
 }
