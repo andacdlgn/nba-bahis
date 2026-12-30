@@ -197,7 +197,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "SAC",
@@ -222,15 +222,15 @@
       "start": "2026-12-30T03:30Z",
       "state": "in",
       "completed": false,
-      "detail": "1:56 - 3rd",
+      "detail": "4.3 - 3rd",
       "period": 3,
-      "clock": "1:56",
+      "clock": "4.3",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 90,
+        "score": 94,
         "winner": false,
         "rec": "24-8"
       },
@@ -238,12 +238,12 @@
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 76,
+        "score": 83,
         "winner": false,
         "rec": "22-9"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-30T05:29:33Z"
+  "updatedAt": "2026-12-30T05:33:35Z"
 }
