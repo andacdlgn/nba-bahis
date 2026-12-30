@@ -87,15 +87,15 @@
       "start": "2026-12-30T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "10:41 - 4th",
+      "detail": "8:49 - 4th",
       "period": 4,
-      "clock": "10:41",
+      "clock": "8:49",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "score": 94,
+        "score": 97,
         "winner": false,
         "rec": "19-11"
       },
@@ -103,7 +103,7 @@
         "abbr": "MIA",
         "name": "Heat",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "score": 81,
+        "score": 89,
         "winner": false,
         "rec": "20-12"
       },
@@ -114,15 +114,15 @@
       "start": "2026-12-30T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:28 - 4th",
+      "detail": "4:02 - 4th",
       "period": 4,
-      "clock": "6:28",
+      "clock": "4:02",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MEM",
         "name": "Grizzlies",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-        "score": 86,
+        "score": 92,
         "winner": false,
         "rec": "22-12"
       },
@@ -130,7 +130,7 @@
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 109,
+        "score": 112,
         "winner": false,
         "rec": "28-6"
       },
@@ -141,9 +141,9 @@
       "start": "2026-12-30T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "2:18 - 4th",
+      "detail": "2:07 - 4th",
       "period": 4,
-      "clock": "2:18",
+      "clock": "2:07",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "OKC",
@@ -168,15 +168,15 @@
       "start": "2026-12-30T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "11:37 - 1st",
+      "detail": "8:38 - 1st",
       "period": 1,
-      "clock": "11:37",
+      "clock": "8:38",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "POR",
         "name": "Trail Blazers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "score": 0,
+        "score": 8,
         "winner": false,
         "rec": "17-15"
       },
@@ -184,7 +184,7 @@
         "abbr": "BKN",
         "name": "Nets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-        "score": 0,
+        "score": 3,
         "winner": false,
         "rec": "12-20"
       },
@@ -195,15 +195,15 @@
       "start": "2026-12-30T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "11:44 - 1st",
+      "detail": "10:12 - 1st",
       "period": 1,
-      "clock": "11:44",
+      "clock": "10:12",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "SAC",
         "name": "Kings",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-        "score": 0,
+        "score": 2,
         "winner": false,
         "rec": "4-26"
       },
@@ -211,7 +211,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 0,
+        "score": 4,
         "winner": false,
         "rec": "21-11"
       },
@@ -245,5 +245,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-30T03:12:39Z"
+  "updatedAt": "2026-12-30T03:16:41Z"
 }
