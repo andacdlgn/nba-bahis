@@ -87,15 +87,15 @@
       "start": "2026-12-31T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "4:38 - 4th",
+      "detail": "1:51 - 4th",
       "period": 4,
-      "clock": "4:38",
+      "clock": "1:51",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "PHX",
         "name": "Suns",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "score": 110,
+        "score": 113,
         "winner": false,
         "rec": "16-16"
       },
@@ -103,7 +103,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 107,
+        "score": 113,
         "winner": false,
         "rec": "22-11"
       },
@@ -114,9 +114,9 @@
       "start": "2026-12-31T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:01 - 4th",
+      "detail": "7:17 - 4th",
       "period": 4,
-      "clock": "8:01",
+      "clock": "7:17",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "UTAH",
@@ -141,15 +141,15 @@
       "start": "2026-12-31T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "10:40 - 3rd",
+      "detail": "8:27 - 3rd",
       "period": 3,
-      "clock": "10:40",
+      "clock": "8:27",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "GS",
         "name": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 57,
+        "score": 65,
         "winner": false,
         "rec": "16-17"
       },
@@ -157,12 +157,12 @@
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 56,
+        "score": 64,
         "winner": false,
         "rec": "22-10"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-31T04:21:46Z"
+  "updatedAt": "2026-12-31T04:25:47Z"
 }
