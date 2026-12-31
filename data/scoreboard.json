@@ -58,27 +58,27 @@
     {
       "id": "401910222",
       "start": "2026-12-31T01:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "55.5 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "55.5",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "CHI",
         "name": "Bulls",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
         "score": 100,
         "winner": false,
-        "rec": "13-19"
+        "rec": "13-20"
       },
       "away": {
         "abbr": "BOS",
         "name": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "score": 115,
-        "winner": false,
-        "rec": "24-8"
+        "winner": true,
+        "rec": "25-8"
       },
       "seasonType": 2
     },
@@ -87,15 +87,15 @@
       "start": "2026-12-31T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "Halftime",
-      "period": 2,
-      "clock": "0.0",
-      "typeName": "STATUS_HALFTIME",
+      "detail": "10:51 - 3rd",
+      "period": 3,
+      "clock": "10:51",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "PHX",
         "name": "Suns",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "score": 55,
+        "score": 58,
         "winner": false,
         "rec": "16-16"
       },
@@ -103,7 +103,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 58,
+        "score": 62,
         "winner": false,
         "rec": "22-11"
       },
@@ -141,15 +141,15 @@
       "start": "2026-12-31T03:00Z",
       "state": "in",
       "completed": false,
-      "detail": "6:43 - 1st",
+      "detail": "4:59 - 1st",
       "period": 1,
-      "clock": "6:43",
+      "clock": "4:59",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "GS",
         "name": "Warriors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-        "score": 16,
+        "score": 18,
         "winner": false,
         "rec": "16-17"
       },
@@ -157,12 +157,12 @@
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 15,
+        "score": 16,
         "winner": false,
         "rec": "22-10"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2026-12-31T03:21:25Z"
+  "updatedAt": "2026-12-31T03:25:26Z"
 }
