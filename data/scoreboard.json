@@ -222,15 +222,15 @@
       "start": "2027-01-01T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:02 - 3rd",
+      "detail": "5:49 - 3rd",
       "period": 3,
-      "clock": "7:02",
+      "clock": "5:49",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "PHX",
         "name": "Suns",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-        "score": 78,
+        "score": 81,
         "winner": false,
         "rec": "17-16"
       },
@@ -238,12 +238,12 @@
         "abbr": "NY",
         "name": "Knicks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-        "score": 66,
+        "score": 69,
         "winner": false,
         "rec": "17-16"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-01T03:44:12Z"
+  "updatedAt": "2027-01-01T03:48:14Z"
 }
