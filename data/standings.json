@@ -259,15 +259,15 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
       "color": "#552583",
       "altColor": "#fdb927",
-      "wins": 25,
+      "wins": 26,
       "losses": 8,
       "seed": 2,
-      "gb": "3.5",
-      "pct": 0.758,
-      "streak": "W2",
-      "last10": "7-3",
+      "gb": "3",
+      "pct": 0.765,
+      "streak": "W3",
+      "last10": "8-2",
       "home": "12-5",
-      "road": "13-3"
+      "road": "14-3"
     },
     {
       "id": "29",
@@ -355,13 +355,13 @@
       "color": "#0a2240",
       "altColor": "#b4975a",
       "wins": 8,
-      "losses": 27,
+      "losses": 28,
       "seed": 13,
-      "gb": "21.5",
-      "pct": 0.229,
-      "streak": "L9",
-      "last10": "1-9",
-      "home": "4-15",
+      "gb": "22",
+      "pct": 0.222,
+      "streak": "L10",
+      "last10": "0-10",
+      "home": "4-16",
       "road": "4-12"
     },
     {
@@ -574,5 +574,5 @@
       "road": "5-13"
     }
   ],
-  "updatedAt": "2027-01-01T03:20:00Z"
+  "updatedAt": "2027-01-01T03:36:08Z"
 }
