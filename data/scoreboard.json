@@ -168,15 +168,15 @@
       "start": "2027-01-01T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "1:14 - 4th",
+      "detail": "22.0 - 4th",
       "period": 4,
-      "clock": "1:14",
+      "clock": "22.0",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "NO",
         "name": "Pelicans",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-        "score": 101,
+        "score": 105,
         "winner": false,
         "rec": "8-27"
       },
@@ -184,7 +184,7 @@
         "abbr": "LAL",
         "name": "Lakers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "score": 109,
+        "score": 113,
         "winner": false,
         "rec": "25-8"
       },
@@ -195,15 +195,15 @@
       "start": "2027-01-01T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "4:01 - 4th",
+      "detail": "1:08 - 4th",
       "period": 4,
-      "clock": "4:01",
+      "clock": "1:08",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "OKC",
         "name": "Thunder",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-        "score": 104,
+        "score": 110,
         "winner": false,
         "rec": "19-14"
       },
@@ -211,7 +211,7 @@
         "abbr": "MIA",
         "name": "Heat",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-        "score": 101,
+        "score": 107,
         "winner": false,
         "rec": "20-13"
       },
@@ -245,5 +245,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-01T03:24:03Z"
+  "updatedAt": "2027-01-01T03:28:04Z"
 }
