@@ -222,9 +222,9 @@
       "start": "2027-01-01T02:00Z",
       "state": "in",
       "completed": false,
-      "detail": "7:48 - 3rd",
+      "detail": "7:02 - 3rd",
       "period": 3,
-      "clock": "7:48",
+      "clock": "7:02",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "PHX",
@@ -245,5 +245,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-01T03:40:10Z"
+  "updatedAt": "2027-01-01T03:44:12Z"
 }
