@@ -14,7 +14,7 @@
       "altColor": "#fdb927",
       "wins": 20,
       "losses": 13,
-      "seed": 5,
+      "seed": 3,
       "gb": "5",
       "pct": 0.606,
       "streak": "W2",
@@ -298,14 +298,14 @@
       "color": "#98002e",
       "altColor": "#000000",
       "wins": 20,
-      "losses": 13,
-      "seed": 3,
-      "gb": "5",
-      "pct": 0.606,
-      "streak": "L4",
-      "last10": "5-5",
+      "losses": 14,
+      "seed": 5,
+      "gb": "5.5",
+      "pct": 0.588,
+      "streak": "L5",
+      "last10": "4-6",
       "home": "13-5",
-      "road": "7-8"
+      "road": "7-9"
     },
     {
       "id": "15",
@@ -392,14 +392,14 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
       "color": "#007ac1",
       "altColor": "#ef3b24",
-      "wins": 19,
+      "wins": 20,
       "losses": 14,
       "seed": 8,
-      "gb": "9.5",
-      "pct": 0.576,
-      "streak": "W4",
+      "gb": "9",
+      "pct": 0.588,
+      "streak": "W5",
       "last10": "8-2",
-      "home": "9-5",
+      "home": "10-5",
       "road": "10-9"
     },
     {
@@ -574,5 +574,5 @@
       "road": "5-13"
     }
   ],
-  "updatedAt": "2027-01-01T03:36:08Z"
+  "updatedAt": "2027-01-01T03:40:10Z"
 }
