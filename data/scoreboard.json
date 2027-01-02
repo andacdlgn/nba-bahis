@@ -114,10 +114,10 @@
       "start": "2027-01-02T01:30Z",
       "state": "in",
       "completed": false,
-      "detail": "1:10 - 4th",
+      "detail": "End of 4th",
       "period": 4,
-      "clock": "1:10",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.1",
+      "typeName": "STATUS_END_PERIOD",
       "home": {
         "abbr": "HOU",
         "name": "Rockets",
@@ -130,7 +130,7 @@
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "score": 112,
+        "score": 114,
         "winner": false,
         "rec": "20-11"
       },
@@ -164,5 +164,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-02T03:49:41Z"
+  "updatedAt": "2027-01-02T03:53:42Z"
 }
