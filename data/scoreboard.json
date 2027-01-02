@@ -141,15 +141,15 @@
       "start": "2027-01-02T02:30Z",
       "state": "in",
       "completed": false,
-      "detail": "5:00 - 3rd",
+      "detail": "4:08 - 3rd",
       "period": 3,
-      "clock": "5:00",
+      "clock": "4:08",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "UTAH",
         "name": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "score": 81,
+        "score": 83,
         "winner": false,
         "rec": "9-25"
       },
@@ -164,5 +164,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-02T04:13:51Z"
+  "updatedAt": "2027-01-02T04:17:52Z"
 }
