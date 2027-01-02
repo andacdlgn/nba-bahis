@@ -4,44 +4,44 @@
     {
       "id": "401910235",
       "start": "2027-01-01T22:00Z",
-      "state": "in",
-      "completed": false,
-      "detail": "5:14 - 3rd",
-      "period": 3,
-      "clock": "5:14",
-      "typeName": "STATUS_IN_PROGRESS",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
+      "period": 4,
+      "clock": "12:00",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "WSH",
         "name": "Wizards",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-        "score": 62,
+        "score": 101,
         "winner": false,
-        "rec": "12-22"
+        "rec": "12-23"
       },
       "away": {
         "abbr": "SA",
         "name": "Spurs",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-        "score": 83,
-        "winner": false,
-        "rec": "30-6"
+        "score": 120,
+        "winner": true,
+        "rec": "31-6"
       },
       "seasonType": 2
     },
     {
       "id": "401910236",
       "start": "2027-01-02T00:30Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "1/1 - 7:30 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "2:36 - 4th",
+      "period": 4,
+      "clock": "2:36",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DET",
         "name": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "score": 0,
+        "score": 112,
         "winner": false,
         "rec": "20-13"
       },
@@ -49,7 +49,7 @@
         "abbr": "ORL",
         "name": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "score": 0,
+        "score": 100,
         "winner": false,
         "rec": "18-15"
       },
@@ -58,17 +58,17 @@
     {
       "id": "401910237",
       "start": "2027-01-02T00:30Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "1/1 - 7:30 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "1:27 - 4th",
+      "period": 4,
+      "clock": "1:27",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "TOR",
         "name": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-        "score": 0,
+        "score": 130,
         "winner": false,
         "rec": "14-19"
       },
@@ -76,7 +76,7 @@
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 0,
+        "score": 90,
         "winner": false,
         "rec": "6-27"
       },
@@ -85,17 +85,17 @@
     {
       "id": "401910238",
       "start": "2027-01-02T01:00Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "1/1 - 8:00 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "8:39 - 4th",
+      "period": 4,
+      "clock": "8:39",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIL",
         "name": "Bucks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-        "score": 0,
+        "score": 83,
         "winner": false,
         "rec": "5-30"
       },
@@ -103,7 +103,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 0,
+        "score": 89,
         "winner": false,
         "rec": "22-12"
       },
@@ -112,17 +112,17 @@
     {
       "id": "401910239",
       "start": "2027-01-02T01:30Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "1/1 - 8:30 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "10:27 - 3rd",
+      "period": 3,
+      "clock": "10:27",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 0,
+        "score": 51,
         "winner": false,
         "rec": "22-11"
       },
@@ -130,7 +130,7 @@
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "score": 0,
+        "score": 66,
         "winner": false,
         "rec": "20-11"
       },
@@ -139,17 +139,17 @@
     {
       "id": "401910240",
       "start": "2027-01-02T02:30Z",
-      "state": "pre",
+      "state": "in",
       "completed": false,
-      "detail": "1/1 - 9:30 PM EST",
-      "period": 0,
-      "clock": "0.0",
-      "typeName": "STATUS_SCHEDULED",
+      "detail": "3:36 - 1st",
+      "period": 1,
+      "clock": "3:36",
+      "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "UTAH",
         "name": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "score": 0,
+        "score": 20,
         "winner": false,
         "rec": "9-25"
       },
@@ -157,12 +157,12 @@
         "abbr": "BOS",
         "name": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "score": 0,
+        "score": 22,
         "winner": false,
         "rec": "25-8"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-01T23:40:35Z"
+  "updatedAt": "2027-01-02T02:57:21Z"
 }
