@@ -33,15 +33,15 @@
       "start": "2027-01-02T00:30Z",
       "state": "in",
       "completed": false,
-      "detail": "2:36 - 4th",
+      "detail": "45.6 - 4th",
       "period": 4,
-      "clock": "2:36",
+      "clock": "45.6",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "DET",
         "name": "Pistons",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-        "score": 112,
+        "score": 119,
         "winner": false,
         "rec": "20-13"
       },
@@ -49,7 +49,7 @@
         "abbr": "ORL",
         "name": "Magic",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-        "score": 100,
+        "score": 104,
         "winner": false,
         "rec": "18-15"
       },
@@ -58,27 +58,27 @@
     {
       "id": "401910237",
       "start": "2027-01-02T00:30Z",
-      "state": "in",
-      "completed": false,
-      "detail": "1:27 - 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "1:27",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "TOR",
         "name": "Raptors",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
         "score": 130,
-        "winner": false,
-        "rec": "14-19"
+        "winner": true,
+        "rec": "15-19"
       },
       "away": {
         "abbr": "LAC",
         "name": "Clippers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-        "score": 90,
+        "score": 95,
         "winner": false,
-        "rec": "6-27"
+        "rec": "6-28"
       },
       "seasonType": 2
     },
@@ -87,9 +87,9 @@
       "start": "2027-01-02T01:00Z",
       "state": "in",
       "completed": false,
-      "detail": "8:39 - 4th",
+      "detail": "8:19 - 4th",
       "period": 4,
-      "clock": "8:39",
+      "clock": "8:19",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "MIL",
@@ -103,7 +103,7 @@
         "abbr": "PHI",
         "name": "76ers",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-        "score": 89,
+        "score": 91,
         "winner": false,
         "rec": "22-12"
       },
@@ -114,15 +114,15 @@
       "start": "2027-01-02T01:30Z",
       "state": "in",
       "completed": false,
-      "detail": "10:27 - 3rd",
+      "detail": "8:03 - 3rd",
       "period": 3,
-      "clock": "10:27",
+      "clock": "8:03",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "HOU",
         "name": "Rockets",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-        "score": 51,
+        "score": 56,
         "winner": false,
         "rec": "22-11"
       },
@@ -130,7 +130,7 @@
         "abbr": "DAL",
         "name": "Mavericks",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-        "score": 66,
+        "score": 74,
         "winner": false,
         "rec": "20-11"
       },
@@ -141,15 +141,15 @@
       "start": "2027-01-02T02:30Z",
       "state": "in",
       "completed": false,
-      "detail": "3:36 - 1st",
+      "detail": "2:04 - 1st",
       "period": 1,
-      "clock": "3:36",
+      "clock": "2:04",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "UTAH",
         "name": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "score": 20,
+        "score": 22,
         "winner": false,
         "rec": "9-25"
       },
@@ -157,12 +157,12 @@
         "abbr": "BOS",
         "name": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "score": 22,
+        "score": 27,
         "winner": false,
         "rec": "25-8"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-02T02:57:21Z"
+  "updatedAt": "2027-01-02T03:01:22Z"
 }
