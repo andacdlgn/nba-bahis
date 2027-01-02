@@ -141,9 +141,9 @@
       "start": "2027-01-02T02:30Z",
       "state": "in",
       "completed": false,
-      "detail": "5:11 - 4th",
+      "detail": "4:41 - 4th",
       "period": 4,
-      "clock": "5:11",
+      "clock": "4:41",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "UTAH",
@@ -164,5 +164,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-02T04:42:04Z"
+  "updatedAt": "2027-01-02T04:46:05Z"
 }
