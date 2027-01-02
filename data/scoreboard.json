@@ -139,30 +139,30 @@
     {
       "id": "401910240",
       "start": "2027-01-02T02:30Z",
-      "state": "in",
-      "completed": false,
-      "detail": "End of 4th",
+      "state": "post",
+      "completed": true,
+      "detail": "Final",
       "period": 4,
-      "clock": "0.1",
-      "typeName": "STATUS_END_PERIOD",
+      "clock": "0.0",
+      "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "UTAH",
         "name": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
         "score": 107,
         "winner": false,
-        "rec": "9-25"
+        "rec": "9-26"
       },
       "away": {
         "abbr": "BOS",
         "name": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
         "score": 121,
-        "winner": false,
-        "rec": "25-8"
+        "winner": true,
+        "rec": "26-8"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-02T04:54:10Z"
+  "updatedAt": "2027-01-02T04:58:11Z"
 }
