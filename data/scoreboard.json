@@ -89,7 +89,7 @@
       "completed": true,
       "detail": "Final",
       "period": 4,
-      "clock": "0.0",
+      "clock": "12:00",
       "typeName": "STATUS_FINAL",
       "home": {
         "abbr": "MIL",
@@ -141,10 +141,10 @@
       "start": "2027-01-02T02:30Z",
       "state": "in",
       "completed": false,
-      "detail": "11.5 - 2nd",
+      "detail": "Halftime",
       "period": 2,
-      "clock": "11.5",
-      "typeName": "STATUS_IN_PROGRESS",
+      "clock": "0.1",
+      "typeName": "STATUS_HALFTIME",
       "home": {
         "abbr": "UTAH",
         "name": "Jazz",
@@ -164,5 +164,5 @@
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-02T03:41:38Z"
+  "updatedAt": "2027-01-02T03:45:39Z"
 }
