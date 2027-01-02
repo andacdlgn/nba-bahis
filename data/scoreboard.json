@@ -141,15 +141,15 @@
       "start": "2027-01-02T02:30Z",
       "state": "in",
       "completed": false,
-      "detail": "11:20 - 3rd",
+      "detail": "9:52 - 3rd",
       "period": 3,
-      "clock": "11:20",
+      "clock": "9:52",
       "typeName": "STATUS_IN_PROGRESS",
       "home": {
         "abbr": "UTAH",
         "name": "Jazz",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-        "score": 67,
+        "score": 70,
         "winner": false,
         "rec": "9-25"
       },
@@ -157,12 +157,12 @@
         "abbr": "BOS",
         "name": "Celtics",
         "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-        "score": 74,
+        "score": 76,
         "winner": false,
         "rec": "25-8"
       },
       "seasonType": 2
     }
   ],
-  "updatedAt": "2027-01-02T03:57:44Z"
+  "updatedAt": "2027-01-02T04:01:45Z"
 }
