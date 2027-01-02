@@ -126,15 +126,15 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
       "color": "#0064b1",
       "altColor": "#bbc4ca",
-      "wins": 20,
+      "wins": 21,
       "losses": 11,
-      "seed": 4,
-      "gb": "8",
-      "pct": 0.645,
-      "streak": "W5",
-      "last10": "8-2",
+      "seed": 3,
+      "gb": "7.5",
+      "pct": 0.656,
+      "streak": "W6",
+      "last10": "9-1",
       "home": "12-5",
-      "road": "8-6"
+      "road": "9-6"
     },
     {
       "id": "7",
@@ -203,13 +203,13 @@
       "color": "#ce0e2d",
       "altColor": "#000000",
       "wins": 22,
-      "losses": 11,
-      "seed": 3,
-      "gb": "7",
-      "pct": 0.667,
-      "streak": "L3",
-      "last10": "4-6",
-      "home": "14-3",
+      "losses": 12,
+      "seed": 4,
+      "gb": "7.5",
+      "pct": 0.647,
+      "streak": "L4",
+      "last10": "3-7",
+      "home": "14-4",
       "road": "8-8"
     },
     {
@@ -574,5 +574,5 @@
       "road": "5-13"
     }
   ],
-  "updatedAt": "2027-01-02T03:29:33Z"
+  "updatedAt": "2027-01-02T03:57:44Z"
 }
